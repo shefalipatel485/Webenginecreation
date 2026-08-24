@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Courses | CodeMaster Academy</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <style>
+
+        .courses-hero {
+            padding: 80px 8%;
+            background: #111827;
+            color: white;
+            text-align: center;
+        }
+
+        .courses-hero h1 {
+            font-size: 48px;
+            margin: 15px 0;
+        }
+
+        .courses-hero h1 span {
+            color: #818cf8;
+        }
+
+        .courses-hero p {
+            max-width: 750px;
+            margin: auto;
+            color: #cbd5e1;
+            line-height: 1.8;
+        }
+
+        .course-card {
+            background: white;
+            border: 1px solid #e5e7eb;
+            border-radius: 18px;
+            padding: 28px;
+            transition: .3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .course-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 45px rgba(0,0,0,.1);
+        }
+
+        .course-icon {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        .course-badge {
+            display: inline-block;
+            padding: 6px 12px;
+            background: #eef2ff;
+            color: #4338ca;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: bold;
+        }
+
+        .course-card h2 {
+            font-size: 24px;
+            margin: 15px 0 10px;
+        }
+
+        .course-card p {
+            color: #64748b;
+            line-height: 1.7;
+        }
+
+        .course-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+            margin: 18px 0;
+        }
+
+        .course-tech span {
+            background: #f1f5f9;
+            padding: 6px 9px;
+            border-radius: 6px;
+            font-size: 11px;
+            color: #334155;
+        }
+
+        .course-meta {
+            display: flex;
+            justify-content: space-between;
+            border-top: 1px solid #e5e7eb;
+            padding-top: 15px;
+            margin-top: 15px;
+            font-size: 13px;
+            color: #64748b;
+        }
+
+        .course-buttons {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .outline-btn {
+            display: inline-block;
+            padding: 11px 16px;
+            border: 1px solid #4f46e5;
+            color: #4f46e5;
+            border-radius: 7px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .outline-btn:hover {
+            background: #4f46e5;
+            color: white;
+        }
+
+        .popular {
+            position: absolute;
+            right: -35px;
+            top: 20px;
+            background: #4f46e5;
+            color: white;
+            padding: 7px 40px;
+            transform: rotate(45deg);
+            font-size: 10px;
+            font-weight: bold;
+        }
+
+        .feature-section {
+            background: #f8fafc;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 25px;
+            border-radius: 14px;
+            border: 1px solid #e5e7eb;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+<!-- HEADER -->
+
+<header>
+
+    <a class="logo" href="index.html">
+        CodeMaster <span>Academy</span>
+    </a>
+
+    <button id="menuBtn">☰</button>
+
+    <nav id="nav">
+
+        <a href="index.html">Home</a>
+
+        <a href="courses.html">Courses</a>
+
+        <a href="about.html">About</a>
+
+        <a href="contact.html">Contact</a>
+
+        <a class="btn" href="contact.html">
+            Enroll Now
+        </a>
+
+    </nav>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="courses-hero">
+
+    <small>CAREER-FOCUSED PROGRAMS</small>
+
+    <h1>
+        Learn. <span>Build.</span> Get Job Ready.
+    </h1>
+
+    <p>
+        Master Full Stack Development, Automation Testing
+        and Generative AI through practical training,
+        real-world projects and modern technologies.
+    </p>
+
+</section>
+
+
+<!-- COURSES -->
+
+<section>
+
+    <div class="heading">
+
+        <small>OUR PROGRAMS</small>
+
+        <h2>
+            Choose Your Career Path
+        </h2>
+
+        <p>
+            Learn the skills companies are using today.
+        </p>
+
+    </div>
+
+
+    <div class="grid two">
+
+
+        <!-- JAVA -->
+
+        <article class="course-card">
+
+            <span class="popular">
+                POPULAR
+            </span>
+
+            <div class="course-icon">
+                ☕
+            </div>
+
+            <span class="course-badge">
+                JAVA + AI
+            </span>
+
+            <h2>
+                Java Full Stack Developer
+                + AI Engineering
+            </h2>
+
+            <p>
+                Become a professional Java Full Stack
+                Developer by learning Java, Spring Boot,
+                React, Microservices, Cloud and AI.
+            </p>
+
+            <div class="course-tech">
+
+                <span>Core Java</span>
+                <span>Spring Boot</span>
+                <span>Hibernate</span>
+                <span>REST API</span>
+                <span>React.js</span>
+                <span>GraphQL</span>
+                <span>Next.js</span>
+                <span>Firebase</span>
+                <span>Firestore</span>
+                <span>Microservices</span>
+                <span>Docker</span>
+                <span>AWS</span>
+                <span>Gemini</span>
+                <span>LangChain4j</span>
+
+            </div>
+
+            <div class="course-meta">
+
+                <span>⏱ 6 Months</span>
+
+                <span>🎓 Certificate</span>
+
+                <span>💻 Projects</span>
+
+            </div>
+
+            <div class="course-buttons">
+
+                <a class="btn"
+                   href="course-details.html?course=java">
+
+                    View Full Course
+
+                </a>
+
+                <a class="outline-btn"
+                   href="brochures/java-full-stack-brochure.pdf"
+                   download>
+
+                    📥 Brochure
+
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- PYTHON -->
+
+        <article class="course-card">
+
+            <div class="course-icon">
+                🐍
+            </div>
+
+            <span class="course-badge">
+                PYTHON + AI
+            </span>
+
+            <h2>
+                Python Full Stack Developer
+                + AI Engineering
+            </h2>
+
+            <p>
+                Master Python, Django, FastAPI,
+                React, Next.js, GraphQL, Firebase
+                and Generative AI.
+            </p>
+
+            <div class="course-tech">
+
+                <span>Python</span>
+                <span>Advanced Python</span>
+                <span>Django</span>
+                <span>FastAPI</span>
+                <span>REST API</span>
+                <span>React.js</span>
+                <span>Next.js</span>
+                <span>GraphQL</span>
+                <span>Firebase</span>
+                <span>Firestore</span>
+                <span>PostgreSQL</span>
+                <span>Gemini</span>
+
+            </div>
+
+            <div class="course-meta">
+
+                <span>⏱ 6 Months</span>
+
+                <span>🎓 Certificate</span>
+
+                <span>💻 Projects</span>
+
+            </div>
+
+            <div class="course-buttons">
+
+                <a class="btn"
+                   href="course-details.html?course=python">
+
+                    View Full Course
+
+                </a>
+
+                <a class="outline-btn"
+                   href="brochures/python-full-stack-brochure.pdf"
+                   download>
+
+                    📥 Brochure
+
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- AUTOMATION -->
+
+        <article class="course-card">
+
+            <div class="course-icon">
+                🧪
+            </div>
+
+            <span class="course-badge">
+                TESTING + AI
+            </span>
+
+            <h2>
+                Automation Test Engineer
+            </h2>
+
+            <p>
+                Build professional automation frameworks
+                using Selenium, Playwright, PyTest,
+                API testing, CI/CD and AI.
+            </p>
+
+            <div class="course-tech">
+
+                <span>Python</span>
+                <span>Selenium</span>
+                <span>Playwright</span>
+                <span>PyTest</span>
+                <span>API Testing</span>
+                <span>Postman</span>
+                <span>Page Object Model</span>
+                <span>Jenkins</span>
+                <span>GitHub Actions</span>
+                <span>Docker</span>
+                <span>AI Testing</span>
+
+            </div>
+
+            <div class="course-meta">
+
+                <span>⏱ 3 Months</span>
+
+                <span>🎓 Certificate</span>
+
+                <span>💻 Framework</span>
+
+            </div>
+
+            <div class="course-buttons">
+
+                <a class="btn"
+                   href="course-details.html?course=automation">
+
+                    View Full Course
+
+                </a>
+
+                <a class="outline-btn"
+                   href="brochures/automation-testing-brochure.pdf"
+                   download>
+
+                    📥 Brochure
+
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- AI -->
+
+        <article class="course-card">
+
+            <div class="course-icon">
+                🤖
+            </div>
+
+            <span class="course-badge">
+                GENERATIVE AI
+            </span>
+
+            <h2>
+                Generative AI Developer
+            </h2>
+
+            <p>
+                Learn to build production-ready AI
+                applications using Java, Python,
+                Gemini, RAG and AI frameworks.
+            </p>
+
+            <div class="course-tech">
+
+                <span>LLM</span>
+                <span>Prompt Engineering</span>
+                <span>Gemini API</span>
+                <span>Java AI</span>
+                <span>Python AI</span>
+                <span>LangChain4j</span>
+                <span>RAG</span>
+                <span>Embeddings</span>
+                <span>AI Agents</span>
+                <span>Chatbots</span>
+
+            </div>
+
+            <div class="course-meta">
+
+                <span>⏱ 3 Months</span>
+
+                <span>🎓 Certificate</span>
+
+                <span>🤖 AI Projects</span>
+
+            </div>
+
+            <div class="course-buttons">
+
+                <a class="btn"
+                   href="course-details.html?course=ai">
+
+                    View Full Course
+
+                </a>
+
+                <a class="outline-btn"
+                   href="brochures/generative-ai-brochure.pdf"
+                   download>
+
+                    📥 Brochure
+
+                </a>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+<!-- WHAT YOU GET -->
+
+<section class="feature-section">
+
+    <div class="heading">
+
+        <small>YOUR LEARNING EXPERIENCE</small>
+
+        <h2>
+            More Than Just Online Classes
+        </h2>
+
+    </div>
+
+
+    <div class="grid three">
+
+        <article class="feature-card">
+
+            <h3>💻 Practical Projects</h3>
+
+            <p>
+                Build real applications instead of
+                learning only theoretical concepts.
+            </p>
+
+        </article>
+
+
+        <article class="feature-card">
+
+            <h3>🤖 AI Skills</h3>
+
+            <p>
+                Learn how developers integrate
+                Generative AI into modern applications.
+            </p>
+
+        </article>
+
+
+        <article class="feature-card">
+
+            <h3>🎯 Interview Preparation</h3>
+
+            <p>
+                Practice technical questions,
+                coding problems and project discussions.
+            </p>
+
+        </article>
+
+
+        <article class="feature-card">
+
+            <h3>📚 Complete Curriculum</h3>
+
+            <p>
+                Beginner to advanced learning path
+                with structured modules.
+            </p>
+
+        </article>
+
+
+        <article class="feature-card">
+
+            <h3>🏆 Certification</h3>
+
+            <p>
+                Receive a course completion certificate
+                after successfully completing the program.
+            </p>
+
+        </article>
+
+
+        <article class="feature-card">
+
+            <h3>🚀 Career Focused</h3>
+
+            <p>
+                Learn technologies and development
+                practices used in real projects.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+
+<section class="cta">
+
+    <h2>
+        Not Sure Which Course Is Right For You?
+    </h2>
+
+    <p>
+        Talk to our team and choose the right
+        career path based on your goals.
+    </p>
+
+    <a class="btn"
+       href="contact.html">
+
+        Talk to Us
+
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div>
+
+        <a class="logo" href="index.html">
+            CodeMaster <span>Academy</span>
+        </a>
+
+        <p>
+            Learn. Build. Grow.
+        </p>
+
+    </div>
+
+
+    <div>
+
+        <h4>Courses</h4>
+
+        <a href="course-details.html?course=java">
+            Java Full Stack + AI
+        </a>
+
+        <a href="course-details.html?course=python">
+            Python Full Stack + AI
+        </a>
+
+        <a href="course-details.html?course=automation">
+            Automation + AI
+        </a>
+
+        <a href="course-details.html?course=ai">
+            Generative AI
+        </a>
+
+    </div>
+
+
+    <div>
+
+        <h4>Company</h4>
+
+        <a href="about.html">
+            About
+        </a>
+
+        <a href="contact.html">
+            Contact
+        </a>
+
+    </div>
+
+</footer>
+
+
+<div class="copy">
+
+    © 2026 CodeMaster Academy.
+    All Rights Reserved.
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

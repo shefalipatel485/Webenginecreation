@@ -1,0 +1,1732 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Course Details | CodeMaster Academy
+    </title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <style>
+
+        .course-hero {
+            background: #111827;
+            color: white;
+            padding: 70px 8%;
+        }
+
+        .course-hero h1 {
+            font-size: 46px;
+            max-width: 900px;
+            margin: 15px 0;
+        }
+
+        .course-hero p {
+            max-width: 800px;
+            color: #cbd5e1;
+            line-height: 1.8;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-top: 25px;
+        }
+
+        .outline-light {
+            display: inline-block;
+            padding: 12px 20px;
+            border: 1px solid #818cf8;
+            color: #c7d2fe;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .course-layout {
+            display: grid;
+            grid-template-columns: 1fr 330px;
+            gap: 35px;
+            align-items: start;
+        }
+
+        .module {
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            margin-bottom: 12px;
+            background: white;
+            overflow: hidden;
+        }
+
+        .module button {
+            width: 100%;
+            padding: 20px;
+            border: none;
+            background: white;
+            text-align: left;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 700;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .module-content {
+            display: none;
+            padding: 0 20px 20px;
+            color: #64748b;
+        }
+
+        .module-content.active {
+            display: block;
+        }
+
+        .module-content ul {
+            padding-left: 20px;
+            line-height: 1.9;
+        }
+
+        .course-sidebar {
+            background: white;
+            border: 1px solid #e5e7eb;
+            padding: 25px;
+            border-radius: 15px;
+            position: sticky;
+            top: 20px;
+        }
+
+        .price {
+            font-size: 32px;
+            font-weight: 800;
+            color: #111827;
+            margin: 10px 0;
+        }
+
+        .old-price {
+            color: #94a3b8;
+            text-decoration: line-through;
+            font-size: 16px;
+        }
+
+        .sidebar-list {
+            margin: 20px 0;
+        }
+
+        .sidebar-list p {
+            font-size: 14px;
+            color: #64748b;
+        }
+
+        .full {
+            width: 100%;
+            text-align: center;
+            display: block;
+            box-sizing: border-box;
+        }
+
+        .download-box {
+            background: #eef2ff;
+            padding: 18px;
+            border-radius: 10px;
+            margin-top: 15px;
+        }
+
+        .download-box a {
+            color: #4338ca;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .project-card {
+            background: white;
+            border: 1px solid #e5e7eb;
+            padding: 22px;
+            border-radius: 12px;
+        }
+
+        .project-card h3 {
+            margin-top: 0;
+        }
+
+        .project-icon {
+            font-size: 30px;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .faq-question {
+            width: 100%;
+            padding: 18px 0;
+            border: none;
+            background: none;
+            text-align: left;
+            font-weight: 700;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .faq-answer {
+            display: none;
+            padding-bottom: 18px;
+            color: #64748b;
+            line-height: 1.7;
+        }
+
+        .faq-answer.active {
+            display: block;
+        }
+
+        @media(max-width:800px) {
+
+            .course-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .course-sidebar {
+                position: static;
+            }
+
+            .course-hero h1 {
+                font-size: 34px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+<!-- HEADER -->
+
+<header>
+
+    <a class="logo" href="index.html">
+        CodeMaster <span>Academy</span>
+    </a>
+
+    <button id="menuBtn">
+        ☰
+    </button>
+
+    <nav id="nav">
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="courses.html">
+            Courses
+        </a>
+
+        <a href="about.html">
+            About
+        </a>
+
+        <a href="contact.html">
+            Contact
+        </a>
+
+    </nav>
+
+</header>
+
+
+<!-- COURSE HERO -->
+
+<section class="course-hero">
+
+    <small id="tag">
+        PROFESSIONAL PROGRAM
+    </small>
+
+    <h1 id="title">
+        Course
+    </h1>
+
+    <p id="intro">
+        Loading course information...
+    </p>
+
+
+    <div class="hero-buttons">
+
+        <a class="btn"
+           href="contact.html">
+
+            Enroll Now
+
+        </a>
+
+
+        <a
+            id="brochure"
+            class="outline-light"
+            href="#"
+            download>
+
+            📥 Download Complete Brochure
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- COURSE CONTENT -->
+
+<section>
+
+    <div class="course-layout">
+
+
+        <!-- MAIN -->
+
+        <main>
+
+            <h2>
+                Complete Course Curriculum
+            </h2>
+
+            <p>
+                Click each module to view the detailed
+                topics covered in the program.
+            </p>
+
+
+            <div id="modules">
+
+                <!-- JS WILL LOAD MODULES -->
+
+            </div>
+
+
+            <!-- PROJECTS -->
+
+            <h2 style="margin-top:50px;">
+                Real-World Projects
+            </h2>
+
+            <div
+                id="projects"
+                class="grid two">
+
+            </div>
+
+
+            <!-- AI -->
+
+            <h2 style="margin-top:50px;">
+                AI & Generative AI
+            </h2>
+
+            <article class="ai">
+
+                <h3>
+                    🤖 Build AI-Powered Applications
+                </h3>
+
+                <p>
+                    Learn how modern developers integrate
+                    Generative AI into real applications.
+                </p>
+
+                <ul>
+
+                    <li>
+                        Google Gemini API
+                    </li>
+
+                    <li>
+                        Prompt Engineering
+                    </li>
+
+                    <li>
+                        AI REST APIs
+                    </li>
+
+                    <li>
+                        AI Chatbot Development
+                    </li>
+
+                    <li>
+                        RAG Fundamentals
+                    </li>
+
+                    <li>
+                        AI Agents Introduction
+                    </li>
+
+                </ul>
+
+            </article>
+
+
+            <!-- FAQ -->
+
+            <h2 style="margin-top:50px;">
+                Frequently Asked Questions
+            </h2>
+
+
+            <div class="faq">
+
+
+                <div class="faq-item">
+
+                    <button class="faq-question">
+                        Who can join this course?
+                    </button>
+
+                    <div class="faq-answer">
+
+                        Students, freshers, working professionals
+                        and anyone interested in building
+                        professional development skills.
+
+                    </div>
+
+                </div>
+
+
+                <div class="faq-item">
+
+                    <button class="faq-question">
+                        Do I need previous programming knowledge?
+                    </button>
+
+                    <div class="faq-answer">
+
+                        Beginner-friendly modules are included.
+                        The exact prerequisites depend on the
+                        selected course.
+
+                    </div>
+
+                </div>
+
+
+                <div class="faq-item">
+
+                    <button class="faq-question">
+                        Will I build real projects?
+                    </button>
+
+                    <div class="faq-answer">
+
+                        Yes. Every program is designed around
+                        practical projects and real development
+                        scenarios.
+
+                    </div>
+
+                </div>
+
+
+                <div class="faq-item">
+
+                    <button class="faq-question">
+                        Is AI included?
+                    </button>
+
+                    <div class="faq-answer">
+
+                        Yes. The relevant Full Stack,
+                        Automation and AI programs include
+                        practical AI modules and projects.
+
+                    </div>
+
+                </div>
+
+
+                <div class="faq-item">
+
+                    <button class="faq-question">
+                        Will I receive a certificate?
+                    </button>
+
+                    <div class="faq-answer">
+
+                        Yes. Students receive a course
+                        completion certificate after completing
+                        the program requirements.
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </main>
+
+
+        <!-- SIDEBAR -->
+
+        <aside class="course-sidebar">
+
+            <small>
+                COURSE INVESTMENT
+            </small>
+
+            <div class="price"
+                 id="price">
+
+                ₹XX,XXX
+
+            </div>
+
+            <span class="old-price"
+                  id="oldPrice">
+
+                ₹XX,XXX
+
+            </span>
+
+
+            <div class="sidebar-list">
+
+                <p>
+                    ✓ Live Practical Training
+                </p>
+
+                <p>
+                    ✓ Real-World Projects
+                </p>
+
+                <p>
+                    ✓ AI Project Module
+                </p>
+
+                <p>
+                    ✓ Interview Preparation
+                </p>
+
+                <p>
+                    ✓ Git & GitHub
+                </p>
+
+                <p>
+                    ✓ Industry Tools
+                </p>
+
+                <p>
+                    ✓ Course Certificate
+                </p>
+
+            </div>
+
+
+            <a class="btn full"
+               href="contact.html">
+
+                Enroll Now
+
+            </a>
+
+
+            <div class="download-box">
+
+                <strong>
+                    📚 Complete Syllabus
+                </strong>
+
+                <p>
+                    Download the detailed course
+                    brochure.
+                </p>
+
+                <a id="sideBrochure"
+                   href="#"
+                   download>
+
+                    Download Brochure →
+
+                </a>
+
+            </div>
+
+        </aside>
+
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+
+<section class="cta">
+
+    <h2>
+        Ready to Start Your Career?
+    </h2>
+
+    <p>
+        Build real projects and learn modern
+        technologies with CodeMaster Academy.
+    </p>
+
+    <a class="btn"
+       href="contact.html">
+
+        Enroll Now
+
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div>
+
+        <a class="logo"
+           href="index.html">
+
+            CodeMaster <span>Academy</span>
+
+        </a>
+
+        <p>
+            Learn. Build. Grow.
+        </p>
+
+    </div>
+
+
+    <div>
+
+        <h4>
+            Courses
+        </h4>
+
+        <a href="course-details.html?course=java">
+            Java Full Stack + AI
+        </a>
+
+        <a href="course-details.html?course=python">
+            Python Full Stack + AI
+        </a>
+
+        <a href="course-details.html?course=automation">
+            Automation + AI
+        </a>
+
+        <a href="course-details.html?course=ai">
+            Generative AI
+        </a>
+
+    </div>
+
+
+    <div>
+
+        <h4>
+            Company
+        </h4>
+
+        <a href="about.html">
+            About
+        </a>
+
+        <a href="contact.html">
+            Contact
+        </a>
+
+    </div>
+
+</footer>
+
+
+<div class="copy">
+
+    © 2026 CodeMaster Academy.
+    All Rights Reserved.
+
+</div>
+
+
+<script src="script.js"></script>
+
+
+<script>
+
+/* ==================================================
+   COURSE DATA
+================================================== */
+
+const courses = {
+
+
+/* ==================================================
+   JAVA
+================================================== */
+
+java: {
+
+    tag: "JAVA + AI CAREER PROGRAM",
+
+    title:
+    "Java Full Stack Developer + AI Engineering",
+
+    intro:
+    "Master Core Java, Spring Boot, Hibernate, REST APIs, MySQL, React.js, GraphQL, Next.js, Firebase, Firestore, Microservices, Docker, AWS and Generative AI.",
+
+    price: "₹49,999",
+
+    oldPrice: "₹69,999",
+
+    brochure:
+    "brochures/java-full-stack-brochure.pdf",
+
+    modules: [
+
+        {
+            title: "Module 1 — Core Java",
+            topics: [
+                "Java Installation & Development Environment",
+                "Variables & Data Types",
+                "Operators",
+                "Conditional Statements",
+                "Loops",
+                "Arrays",
+                "Strings",
+                "Methods",
+                "Classes & Objects",
+                "Constructors",
+                "Encapsulation",
+                "Inheritance",
+                "Polymorphism",
+                "Abstraction",
+                "Interfaces",
+                "Packages"
+            ]
+        },
+
+        {
+            title: "Module 2 — Advanced Java",
+            topics: [
+                "Exception Handling",
+                "Collections Framework",
+                "Generics",
+                "Java 8+ Features",
+                "Lambda Expressions",
+                "Functional Interfaces",
+                "Stream API",
+                "Optional",
+                "Date & Time API",
+                "File Handling",
+                "Multithreading",
+                "Concurrency",
+                "JDBC",
+                "Design Patterns"
+            ]
+        },
+
+        {
+            title: "Module 3 — Spring & Spring Boot",
+            topics: [
+                "Spring Core",
+                "IoC",
+                "Dependency Injection",
+                "Spring MVC",
+                "Spring Boot",
+                "Configuration",
+                "Profiles",
+                "Actuator",
+                "Logging",
+                "Validation",
+                "Global Exception Handling"
+            ]
+        },
+
+        {
+            title: "Module 4 — Hibernate & JPA",
+            topics: [
+                "ORM Concepts",
+                "Hibernate",
+                "JPA",
+                "Entity Mapping",
+                "One-to-One",
+                "One-to-Many",
+                "Many-to-Many",
+                "JPQL",
+                "Native Queries",
+                "Pagination",
+                "Sorting",
+                "Transactions"
+            ]
+        },
+
+        {
+            title: "Module 5 — REST API Development",
+            topics: [
+                "REST Architecture",
+                "HTTP Methods",
+                "HTTP Status Codes",
+                "JSON",
+                "DTO",
+                "Request & Response",
+                "Validation",
+                "Exception Handling",
+                "Postman",
+                "Swagger",
+                "OpenAPI"
+            ]
+        },
+
+        {
+            title: "Module 6 — MySQL & Database",
+            topics: [
+                "SQL Fundamentals",
+                "CRUD",
+                "Joins",
+                "Subqueries",
+                "Aggregate Functions",
+                "Views",
+                "Indexes",
+                "Transactions",
+                "Normalization",
+                "Query Optimization"
+            ]
+        },
+
+        {
+            title: "Module 7 — React.js",
+            topics: [
+                "Modern JavaScript ES6+",
+                "JSX",
+                "Components",
+                "Props",
+                "State",
+                "Events",
+                "Forms",
+                "Conditional Rendering",
+                "Lists",
+                "React Router"
+            ]
+        },
+
+        {
+            title: "Module 8 — Advanced React.js",
+            topics: [
+                "useState",
+                "useEffect",
+                "useContext",
+                "useReducer",
+                "useMemo",
+                "useCallback",
+                "useRef",
+                "Custom Hooks",
+                "Context API",
+                "Protected Routes",
+                "Lazy Loading",
+                "Code Splitting",
+                "Error Boundaries",
+                "Performance Optimization",
+                "Reusable Components"
+            ]
+        },
+
+        {
+            title: "Module 9 — React Authentication",
+            topics: [
+                "Login & Registration",
+                "JWT Authentication",
+                "Protected Routes",
+                "Role-Based Access",
+                "Token Management",
+                "Logout",
+                "Session Management",
+                "React + Spring Boot Authentication"
+            ]
+        },
+
+        {
+            title: "Module 10 — GraphQL",
+            topics: [
+                "GraphQL Fundamentals",
+                "Schema",
+                "Types",
+                "Queries",
+                "Mutations",
+                "Variables",
+                "Arguments",
+                "Resolvers",
+                "GraphQL API",
+                "GraphQL + Spring Boot",
+                "GraphQL + React",
+                "Apollo Client",
+                "Apollo Cache",
+                "GraphQL Authentication"
+            ]
+        },
+
+        {
+            title: "Module 11 — Next.js",
+            topics: [
+                "Next.js Fundamentals",
+                "App Router",
+                "Layouts",
+                "Server Components",
+                "Client Components",
+                "Routing",
+                "Dynamic Routes",
+                "Loading UI",
+                "Error Handling",
+                "API Routes",
+                "Server Actions",
+                "Data Fetching",
+                "Authentication",
+                "Middleware",
+                "SEO",
+                "Deployment"
+            ]
+        },
+
+        {
+            title: "Module 12 — Firebase & Firestore",
+            topics: [
+                "Firebase Project Setup",
+                "Firebase Authentication",
+                "Email & Password Authentication",
+                "Google Authentication",
+                "Authentication State",
+                "Firestore",
+                "Collections",
+                "Documents",
+                "CRUD Operations",
+                "Queries",
+                "Real-Time Data",
+                "Firestore Security Rules",
+                "Firebase Storage",
+                "React + Firebase"
+            ]
+        },
+
+        {
+            title: "Module 13 — Microservices",
+            topics: [
+                "Microservices Architecture",
+                "Monolith vs Microservices",
+                "Eureka",
+                "API Gateway",
+                "OpenFeign",
+                "Service Communication",
+                "Config Server",
+                "Circuit Breaker",
+                "Resilience",
+                "JWT Security",
+                "Distributed Transactions"
+            ]
+        },
+
+        {
+            title: "Module 14 — Docker & AWS",
+            topics: [
+                "Git",
+                "GitHub",
+                "Docker",
+                "Dockerfile",
+                "Docker Compose",
+                "Jenkins",
+                "CI/CD",
+                "AWS EC2",
+                "Application Deployment"
+            ]
+        },
+
+        {
+            title: "Module 15 — AI Development",
+            topics: [
+                "Generative AI Fundamentals",
+                "LLM Concepts",
+                "Prompt Engineering",
+                "Google Gemini API",
+                "Java + Gemini",
+                "Spring Boot + Gemini",
+                "LangChain4j",
+                "AI REST APIs",
+                "Chat Memory",
+                "RAG Fundamentals",
+                "AI Agents"
+            ]
+        }
+
+    ],
+
+    projects: [
+
+        ["☕","E-Commerce Application"],
+        ["⚙","Microservices Task Management"],
+        ["◇","GraphQL Full Stack Application"],
+        ["🔥","Firebase Authentication Application"],
+        ["🤖","Java + Gemini AI Chatbot"],
+        ["🎓","AI Course Assistant"]
+
+    ]
+
+},
+
+
+/* ==================================================
+   PYTHON
+================================================== */
+
+python: {
+
+    tag: "PYTHON + AI CAREER PROGRAM",
+
+    title:
+    "Python Full Stack Developer + AI Engineering",
+
+    intro:
+    "Master Python, Advanced Python, FastAPI, Django, REST APIs, React.js, Next.js, GraphQL, Firebase, Firestore, databases and Generative AI.",
+
+    price: "₹44,999",
+
+    oldPrice: "₹64,999",
+
+    brochure:
+    "brochures/python-full-stack-brochure.pdf",
+
+    modules: [
+
+        {
+            title: "Module 1 — Python Fundamentals",
+            topics: [
+                "Python Installation",
+                "Variables",
+                "Data Types",
+                "Operators",
+                "Conditions",
+                "Loops",
+                "Functions",
+                "Strings",
+                "Lists",
+                "Tuples",
+                "Sets",
+                "Dictionaries",
+                "Comprehensions",
+                "Modules & Packages"
+            ]
+        },
+
+        {
+            title: "Module 2 — Advanced Python",
+            topics: [
+                "OOP",
+                "Exception Handling",
+                "File Handling",
+                "Decorators",
+                "Generators",
+                "Iterators",
+                "Lambda Functions",
+                "Regular Expressions",
+                "Virtual Environments",
+                "Multithreading",
+                "Multiprocessing",
+                "Async Programming"
+            ]
+        },
+
+        {
+            title: "Module 3 — FastAPI",
+            topics: [
+                "FastAPI Architecture",
+                "Uvicorn",
+                "Routes",
+                "Path Parameters",
+                "Query Parameters",
+                "Request Body",
+                "Pydantic",
+                "Validation",
+                "CRUD APIs",
+                "Dependency Injection",
+                "Middleware",
+                "JWT Authentication",
+                "OAuth2",
+                "CORS",
+                "File Upload",
+                "Background Tasks",
+                "Async APIs",
+                "Swagger",
+                "OpenAPI",
+                "FastAPI + PostgreSQL"
+            ]
+        },
+
+        {
+            title: "Module 4 — Django",
+            topics: [
+                "Django Architecture",
+                "Project & App",
+                "Models",
+                "Views",
+                "Templates",
+                "Forms",
+                "Django ORM",
+                "Authentication",
+                "Sessions",
+                "CRUD",
+                "Admin",
+                "Middleware",
+                "Security"
+            ]
+        },
+
+        {
+            title: "Module 5 — Django REST Framework",
+            topics: [
+                "Serializers",
+                "API Views",
+                "ViewSets",
+                "Routers",
+                "JWT",
+                "Permissions",
+                "Pagination",
+                "Filtering",
+                "Searching",
+                "API Documentation"
+            ]
+        },
+
+        {
+            title: "Module 6 — React.js",
+            topics: [
+                "Modern JavaScript",
+                "JSX",
+                "Components",
+                "Props",
+                "State",
+                "Events",
+                "Hooks",
+                "Forms",
+                "React Router",
+                "Context API"
+            ]
+        },
+
+        {
+            title: "Module 7 — Advanced React.js",
+            topics: [
+                "Custom Hooks",
+                "useReducer",
+                "useMemo",
+                "useCallback",
+                "useRef",
+                "Performance Optimization",
+                "Lazy Loading",
+                "Code Splitting",
+                "Error Boundaries",
+                "Reusable Components",
+                "Protected Routes",
+                "Role-Based UI"
+            ]
+        },
+
+        {
+            title: "Module 8 — Firebase & Firestore",
+            topics: [
+                "Firebase Authentication",
+                "Google Login",
+                "Email Authentication",
+                "Authentication State",
+                "Firestore",
+                "CRUD",
+                "Queries",
+                "Real-Time Updates",
+                "Security Rules",
+                "Firebase Storage"
+            ]
+        },
+
+        {
+            title: "Module 9 — GraphQL",
+            topics: [
+                "GraphQL Fundamentals",
+                "Schema",
+                "Queries",
+                "Mutations",
+                "Resolvers",
+                "Variables",
+                "GraphQL Authentication",
+                "Apollo Client",
+                "React + GraphQL"
+            ]
+        },
+
+        {
+            title: "Module 10 — Next.js",
+            topics: [
+                "Next.js Fundamentals",
+                "App Router",
+                "Server Components",
+                "Client Components",
+                "Dynamic Routing",
+                "API Routes",
+                "Data Fetching",
+                "Server Actions",
+                "Authentication",
+                "Middleware",
+                "SEO",
+                "Deployment"
+            ]
+        },
+
+        {
+            title: "Module 11 — Python AI",
+            topics: [
+                "Generative AI",
+                "Prompt Engineering",
+                "Gemini API",
+                "Python + Gemini",
+                "AI Chatbots",
+                "RAG",
+                "Embeddings",
+                "Vector Databases",
+                "AI Agents",
+                "Document AI"
+            ]
+        }
+
+    ],
+
+    projects: [
+
+        ["⚡","FastAPI Employee Management"],
+        ["🌐","Django E-Commerce"],
+        ["⚛","React + FastAPI Application"],
+        ["◇","GraphQL Application"],
+        ["🔥","Firebase Authentication App"],
+        ["🤖","Python AI Chatbot"]
+
+    ]
+
+},
+
+
+/* ==================================================
+   AUTOMATION
+================================================== */
+
+automation: {
+
+    tag:
+    "AUTOMATION + AI PROGRAM",
+
+    title:
+    "Automation Test Engineer — Selenium + Playwright + API + AI",
+
+    intro:
+    "Build professional automation frameworks using Python, Selenium, Playwright, PyTest, API automation, CI/CD and AI-powered testing.",
+
+    price: "₹29,999",
+
+    oldPrice: "₹39,999",
+
+    brochure:
+    "brochures/automation-testing-brochure.pdf",
+
+    modules: [
+
+        {
+            title: "Module 1 — Software Testing",
+            topics: [
+                "SDLC",
+                "STLC",
+                "Manual Testing",
+                "Test Scenarios",
+                "Test Cases",
+                "Defect Life Cycle",
+                "Severity & Priority",
+                "Smoke Testing",
+                "Sanity Testing",
+                "Regression Testing",
+                "Functional Testing"
+            ]
+        },
+
+        {
+            title: "Module 2 — Python for Automation",
+            topics: [
+                "Python Fundamentals",
+                "Functions",
+                "Collections",
+                "OOP",
+                "Exception Handling",
+                "File Handling",
+                "Modules",
+                "Packages",
+                "Virtual Environment",
+                "PyTest"
+            ]
+        },
+
+        {
+            title: "Module 3 — Selenium Automation",
+            topics: [
+                "Selenium Architecture",
+                "WebDriver",
+                "Browser Automation",
+                "Locators",
+                "XPath",
+                "CSS Selectors",
+                "Waits",
+                "Dropdowns",
+                "Alerts",
+                "Frames",
+                "Multiple Windows",
+                "Mouse Actions",
+                "Keyboard Actions",
+                "JavaScript Executor",
+                "Screenshots",
+                "File Upload"
+            ]
+        },
+
+        {
+            title: "Module 4 — Playwright Automation",
+            topics: [
+                "Playwright Architecture",
+                "Chromium",
+                "Firefox",
+                "WebKit",
+                "Locators",
+                "Auto-Waiting",
+                "Assertions",
+                "Browser Context",
+                "Authentication",
+                "Cookies",
+                "Network Interception",
+                "Screenshots",
+                "Video Recording",
+                "Trace Viewer",
+                "Parallel Testing",
+                "Cross-Browser Testing",
+                "PyTest + Playwright"
+            ]
+        },
+
+        {
+            title: "Module 5 — API Testing",
+            topics: [
+                "REST API",
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE",
+                "Headers",
+                "Parameters",
+                "Authentication",
+                "Postman",
+                "Requests Library",
+                "JSON Validation",
+                "API Assertions",
+                "Playwright API Testing"
+            ]
+        },
+
+        {
+            title: "Module 6 — Automation Framework",
+            topics: [
+                "Page Object Model",
+                "Base Classes",
+                "Utilities",
+                "Configuration",
+                "Test Data",
+                "Fixtures",
+                "Logging",
+                "Screenshots",
+                "Reports",
+                "Parallel Execution",
+                "Environment Management"
+            ]
+        },
+
+        {
+            title: "Module 7 — CI/CD",
+            topics: [
+                "Git",
+                "GitHub",
+                "Branching",
+                "Pull Requests",
+                "Jenkins",
+                "GitHub Actions",
+                "Docker Basics",
+                "Automated Test Execution",
+                "CI Pipeline",
+                "Test Reports"
+            ]
+        },
+
+        {
+            title: "Module 8 — AI for Test Automation",
+            topics: [
+                "AI Test Case Generation",
+                "AI Test Scenario Generation",
+                "AI Test Data Generation",
+                "AI Bug Analysis",
+                "AI Test Documentation",
+                "AI Failure Analysis",
+                "AI Automation Assistant"
+            ]
+        }
+
+    ],
+
+    projects: [
+
+        ["🧪","Selenium Automation Framework"],
+        ["🎭","Playwright Testing Framework"],
+        ["🔌","API Automation Framework"],
+        ["🌐","Cross Browser Testing"],
+        ["🤖","AI Test Case Generator"],
+        ["🔍","AI Bug Analyzer"]
+
+    ]
+
+},
+
+
+/* ==================================================
+   AI
+================================================== */
+
+ai: {
+
+    tag:
+    "GENERATIVE AI PROGRAM",
+
+    title:
+    "Generative AI Developer — Java + Python",
+
+    intro:
+    "Learn to build modern AI applications using Java, Python, Google Gemini, LangChain4j, RAG, embeddings, chatbots and AI agents.",
+
+    price: "₹34,999",
+
+    oldPrice: "₹49,999",
+
+    brochure:
+    "brochures/generative-ai-brochure.pdf",
+
+    modules: [
+
+        {
+            title: "Module 1 — Generative AI Fundamentals",
+            topics: [
+                "AI vs ML vs Generative AI",
+                "LLM Fundamentals",
+                "Tokens",
+                "Context",
+                "Prompt Engineering",
+                "Temperature",
+                "Structured Output",
+                "AI API Concepts"
+            ]
+        },
+
+        {
+            title: "Module 2 — Google Gemini API",
+            topics: [
+                "Gemini API Setup",
+                "API Authentication",
+                "Text Generation",
+                "Chat Applications",
+                "Structured Responses",
+                "Multimodal AI",
+                "Error Handling",
+                "Rate Limits"
+            ]
+        },
+
+        {
+            title: "Module 3 — Java AI Development",
+            topics: [
+                "Spring Boot + Gemini",
+                "Spring AI",
+                "LangChain4j",
+                "AI Services",
+                "Prompt Templates",
+                "Chat Memory",
+                "RAG",
+                "AI REST APIs",
+                "AI Agents"
+            ]
+        },
+
+        {
+            title: "Module 4 — Python AI Development",
+            topics: [
+                "Python + Gemini",
+                "AI REST APIs",
+                "Chatbots",
+                "Embeddings",
+                "RAG",
+                "Document Processing",
+                "Vector Databases",
+                "AI Agents"
+            ]
+        },
+
+        {
+            title: "Module 5 — RAG Applications",
+            topics: [
+                "RAG Architecture",
+                "Documents",
+                "Chunking",
+                "Embeddings",
+                "Vector Search",
+                "Retrieval",
+                "Context Injection",
+                "RAG Chatbot"
+            ]
+        },
+
+        {
+            title: "Module 6 — AI Agents",
+            topics: [
+                "AI Agent Concepts",
+                "Tools",
+                "Function Calling",
+                "Agent Workflows",
+                "Memory",
+                "Multi-Step Tasks",
+                "AI Automation"
+            ]
+        }
+
+    ],
+
+    projects: [
+
+        ["🤖","Java AI Chatbot"],
+        ["🐍","Python AI Assistant"],
+        ["📄","AI Document Chatbot"],
+        ["📝","AI Resume Analyzer"],
+        ["🧪","AI Test Case Generator"],
+        ["🎓","AI Course Assistant"]
+
+    ]
+
+}
+
+};
+
+
+/* ==================================================
+   GET COURSE
+================================================== */
+
+const params =
+new URLSearchParams(window.location.search);
+
+const courseName =
+params.get("course") || "java";
+
+const course =
+courses[courseName] || courses.java;
+
+
+/* ==================================================
+   BASIC DETAILS
+================================================== */
+
+document.getElementById("tag").textContent =
+course.tag;
+
+document.getElementById("title").textContent =
+course.title;
+
+document.getElementById("intro").textContent =
+course.intro;
+
+document.getElementById("price").textContent =
+course.price;
+
+document.getElementById("oldPrice").textContent =
+course.oldPrice;
+
+
+/* ==================================================
+   BROCHURE
+================================================== */
+
+document.getElementById("brochure").href =
+course.brochure;
+
+document.getElementById("sideBrochure").href =
+course.brochure;
+
+
+/* ==================================================
+   MODULES
+================================================== */
+
+const modulesContainer =
+document.getElementById("modules");
+
+
+course.modules.forEach(
+    function(module, index) {
+
+        const wrapper =
+        document.createElement("div");
+
+        wrapper.className =
+        "module";
+
+
+        const button =
+        document.createElement("button");
+
+        button.innerHTML =
+        `
+            <span>${module.title}</span>
+            <span>+</span>
+        `;
+
+
+        const content =
+        document.createElement("div");
+
+        content.className =
+        "module-content";
+
+
+        let html = "<ul>";
+
+        module.topics.forEach(
+            function(topic) {
+
+                html +=
+                `<li>${topic}</li>`;
+
+            }
+        );
+
+        html += "</ul>";
+
+        content.innerHTML = html;
+
+
+        button.onclick =
+        function() {
+
+            content.classList.toggle("active");
+
+            const symbol =
+            button.querySelector("span:last-child");
+
+            symbol.textContent =
+            content.classList.contains("active")
+            ? "−"
+            : "+";
+
+        };
+
+
+        wrapper.appendChild(button);
+
+        wrapper.appendChild(content);
+
+        modulesContainer.appendChild(wrapper);
+
+    }
+);
+
+
+/* ==================================================
+   PROJECTS
+================================================== */
+
+const projectContainer =
+document.getElementById("projects");
+
+
+course.projects.forEach(
+    function(project) {
+
+        const article =
+        document.createElement("article");
+
+        article.className =
+        "project-card";
+
+
+        article.innerHTML = `
+
+            <div class="project-icon">
+                ${project[0]}
+            </div>
+
+            <h3>
+                ${project[1]}
+            </h3>
+
+            <p>
+                Build a practical project using
+                industry tools and development practices.
+            </p>
+
+        `;
+
+
+        projectContainer.appendChild(article);
+
+    }
+);
+
+
+/* ==================================================
+   FAQ
+================================================== */
+
+document.querySelectorAll(
+    ".faq-question"
+).forEach(
+
+    function(button) {
+
+        button.addEventListener(
+            "click",
+            function() {
+
+                const answer =
+                button.nextElementSibling;
+
+                answer.classList.toggle(
+                    "active"
+                );
+
+            }
+        );
+
+    }
+
+);
+
+</script>
+
+</body>
+</html>
