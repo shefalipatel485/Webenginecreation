@@ -8,176 +8,1118 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <title>Courses | CodeMaster Academy</title>
+    <title>Courses | Webenginecreation</title>
+
+    <meta name="description"
+          content="Explore Webenginecreation Java, Python, Automation Testing and Generative AI career-focused courses.">
 
     <link rel="stylesheet"
           href="style.css">
 
     <style>
 
-        .courses-hero {
-            padding: 80px 8%;
-            background: #111827;
-            color: white;
-            text-align: center;
+        /* =====================================================
+           COURSES PAGE
+           SAME WHITE THEME AS INDEX.HTML
+        ===================================================== */
+
+        * {
+            box-sizing: border-box;
         }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            overflow-x: hidden;
+            background: #ffffff;
+            color: #0f172a;
+        }
+
+
+        /* =====================================================
+           COURSE HERO
+        ===================================================== */
+
+        .courses-hero {
+
+            position: relative;
+
+            padding: 95px 8% 90px;
+
+            background:
+                radial-gradient(
+                    circle at 10% 20%,
+                    rgba(99,102,241,.10),
+                    transparent 28%
+                ),
+                radial-gradient(
+                    circle at 90% 70%,
+                    rgba(168,85,247,.10),
+                    transparent 28%
+                ),
+                linear-gradient(
+                    135deg,
+                    #ffffff,
+                    #f8fafc
+                );
+
+            text-align: center;
+
+            overflow: hidden;
+
+            border-bottom: 1px solid #eef2f7;
+        }
+
+
+        /* subtle animated grid */
+
+        .courses-hero::before {
+
+            content: "";
+
+            position: absolute;
+
+            inset: 0;
+
+            background-image:
+                linear-gradient(
+                    rgba(99,102,241,.035) 1px,
+                    transparent 1px
+                ),
+                linear-gradient(
+                    90deg,
+                    rgba(99,102,241,.035) 1px,
+                    transparent 1px
+                );
+
+            background-size: 45px 45px;
+
+            mask-image:
+                linear-gradient(
+                    to bottom,
+                    black,
+                    transparent
+                );
+
+            animation:
+                gridMove 15s linear infinite;
+        }
+
+
+        @keyframes gridMove {
+
+            from {
+                transform: translateY(0);
+            }
+
+            to {
+                transform: translateY(45px);
+            }
+
+        }
+
+
+        .courses-hero > * {
+
+            position: relative;
+
+            z-index: 2;
+
+        }
+
+
+        /* floating glow */
+
+        .courses-hero::after {
+
+            content: "";
+
+            position: absolute;
+
+            width: 260px;
+
+            height: 260px;
+
+            border-radius: 50%;
+
+            background:
+                radial-gradient(
+                    circle,
+                    rgba(99,102,241,.12),
+                    transparent 70%
+                );
+
+            right: -100px;
+
+            top: -100px;
+
+            animation:
+                heroFloat 6s ease-in-out infinite;
+        }
+
+
+        @keyframes heroFloat {
+
+            0%,100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(25px);
+            }
+
+        }
+
+
+        /* badge */
+
+        .courses-hero small {
+
+            display: inline-block;
+
+            padding: 9px 18px;
+
+            border: 1px solid #c7d2fe;
+
+            border-radius: 50px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #eef2ff,
+                    #f5f3ff
+                );
+
+            color: #4f46e5;
+
+            letter-spacing: 1.5px;
+
+            font-weight: 800;
+
+            font-size: 11px;
+
+            animation:
+                badgePulse 2.5s infinite;
+        }
+
+
+        @keyframes badgePulse {
+
+            0%,100% {
+                box-shadow:
+                    0 0 0 rgba(99,102,241,0);
+            }
+
+            50% {
+                box-shadow:
+                    0 0 30px rgba(99,102,241,.15);
+            }
+
+        }
+
+
+        /* title */
 
         .courses-hero h1 {
-            font-size: 48px;
-            margin: 15px 0;
+
+            font-size:
+                clamp(38px, 6vw, 68px);
+
+            line-height: 1.05;
+
+            margin:
+                25px 0 20px;
+
+            font-weight: 800;
+
+            letter-spacing: -2px;
+
+            color: #0f172a;
         }
+
 
         .courses-hero h1 span {
-            color: #818cf8;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #4f46e5,
+                    #7c3aed,
+                    #0284c7
+                );
+
+            -webkit-background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+
+            background-size: 200%;
+
+            animation:
+                gradientMove 4s ease infinite;
         }
+
+
+        @keyframes gradientMove {
+
+            0% {
+                background-position: 0%;
+            }
+
+            50% {
+                background-position: 100%;
+            }
+
+            100% {
+                background-position: 0%;
+            }
+
+        }
+
 
         .courses-hero p {
-            max-width: 750px;
+
+            max-width: 780px;
+
             margin: auto;
-            color: #cbd5e1;
+
+            color: #64748b;
+
             line-height: 1.8;
+
+            font-size: 17px;
         }
+
+
+
+        /* =====================================================
+           COURSE GRID
+        ===================================================== */
+
+        .grid.two {
+
+            gap: 30px;
+
+        }
+
+
+
+        /* =====================================================
+           COURSE CARD
+        ===================================================== */
 
         .course-card {
-            background: white;
-            border: 1px solid #e5e7eb;
-            border-radius: 18px;
-            padding: 28px;
-            transition: .3s;
+
             position: relative;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    #ffffff,
+                    #f8fafc
+                );
+
+            border:
+                1px solid #e2e8f0;
+
+            border-radius: 24px;
+
+            padding: 32px;
+
             overflow: hidden;
+
+            transition:
+                transform .45s ease,
+                box-shadow .45s ease,
+                border-color .45s ease;
+
+            animation:
+                cardReveal .8s ease both;
         }
+
+
+        @keyframes cardReveal {
+
+            from {
+
+                opacity: 0;
+
+                transform:
+                    translateY(35px)
+                    scale(.97);
+
+            }
+
+            to {
+
+                opacity: 1;
+
+                transform:
+                    translateY(0)
+                    scale(1);
+
+            }
+
+        }
+
+
+        /* animated top line */
+
+        .course-card::before {
+
+            content: "";
+
+            position: absolute;
+
+            top: 0;
+
+            left: -100%;
+
+            width: 100%;
+
+            height: 3px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    transparent,
+                    #4f46e5,
+                    #7c3aed,
+                    #0284c7,
+                    transparent
+                );
+
+            transition: .6s;
+        }
+
+
+        .course-card:hover::before {
+
+            left: 100%;
+
+        }
+
 
         .course-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 20px 45px rgba(0,0,0,.1);
+
+            transform:
+                translateY(-12px)
+                scale(1.015);
+
+            border-color:
+                #a5b4fc;
+
+            box-shadow:
+                0 25px 70px
+                rgba(79,70,229,.13),
+
+                0 5px 20px
+                rgba(0,0,0,.06);
         }
 
+
+        /* background glow */
+
+        .course-card::after {
+
+            content: "";
+
+            position: absolute;
+
+            width: 180px;
+
+            height: 180px;
+
+            border-radius: 50%;
+
+            background:
+                radial-gradient(
+                    circle,
+                    rgba(99,102,241,.09),
+                    transparent 70%
+                );
+
+            right: -80px;
+
+            bottom: -80px;
+
+            transition: .5s;
+        }
+
+
+        .course-card:hover::after {
+
+            transform:
+                scale(1.8);
+
+        }
+
+
+
+        /* =====================================================
+           ICON
+        ===================================================== */
+
         .course-icon {
-            font-size: 42px;
+
+            width: 70px;
+
+            height: 70px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            font-size: 38px;
+
+            border-radius: 18px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #eef2ff,
+                    #f5f3ff
+                );
+
+            margin-bottom: 18px;
+
+            transition:
+                transform .4s ease,
+                box-shadow .4s ease;
+        }
+
+
+        .course-card:hover .course-icon {
+
+            transform:
+                rotate(-5deg)
+                scale(1.1);
+
+            box-shadow:
+                0 12px 30px
+                rgba(99,102,241,.20);
+        }
+
+
+
+        /* =====================================================
+           BADGE
+        ===================================================== */
+
+        .course-badge {
+
+            display: inline-block;
+
+            padding:
+                7px 13px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #eef2ff,
+                    #f5f3ff
+                );
+
+            color: #4338ca;
+
+            border:
+                1px solid #c7d2fe;
+
+            border-radius: 50px;
+
+            font-size: 10px;
+
+            font-weight: 800;
+
+            letter-spacing: .8px;
+        }
+
+
+
+        /* =====================================================
+           COURSE TITLE
+        ===================================================== */
+
+        .course-card h2 {
+
+            font-size: 25px;
+
+            line-height: 1.3;
+
+            margin:
+                18px 0 12px;
+
+            color: #0f172a;
+        }
+
+
+        .course-card p {
+
+            color: #64748b;
+
+            line-height: 1.75;
+
+        }
+
+
+
+        /* =====================================================
+           TECHNOLOGY TAGS
+        ===================================================== */
+
+        .course-tech {
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 8px;
+
+            margin:
+                22px 0;
+        }
+
+
+        .course-tech span {
+
+            background: #f1f5f9;
+
+            border:
+                1px solid #e2e8f0;
+
+            padding:
+                7px 10px;
+
+            border-radius: 8px;
+
+            font-size: 11px;
+
+            color: #334155;
+
+            transition:
+                background .25s,
+                color .25s,
+                transform .25s,
+                border-color .25s;
+        }
+
+
+        .course-tech span:hover {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #4f46e5,
+                    #7c3aed
+                );
+
+            color: white;
+
+            border-color:
+                #4f46e5;
+
+            transform:
+                translateY(-3px);
+        }
+
+
+
+        /* =====================================================
+           META
+        ===================================================== */
+
+        .course-meta {
+
+            display: flex;
+
+            justify-content:
+                space-between;
+
+            flex-wrap: wrap;
+
+            gap: 10px;
+
+            border-top:
+                1px solid #e5e7eb;
+
+            padding-top: 17px;
+
+            margin-top: 18px;
+
+            font-size: 12px;
+
+            color: #64748b;
+        }
+
+
+
+        /* =====================================================
+           BUTTONS
+        ===================================================== */
+
+        .course-buttons {
+
+            display: flex;
+
+            gap: 10px;
+
+            flex-wrap: wrap;
+
+            margin-top: 24px;
+        }
+
+
+        .course-buttons .btn {
+
+            transition:
+                transform .25s,
+                box-shadow .25s;
+        }
+
+
+        .course-buttons .btn:hover {
+
+            transform:
+                translateY(-3px);
+
+            box-shadow:
+                0 10px 25px
+                rgba(79,70,229,.25);
+        }
+
+
+        .outline-btn {
+
+            display: inline-flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            padding:
+                11px 17px;
+
+            border:
+                1px solid #4f46e5;
+
+            color:
+                #4f46e5;
+
+            background: white;
+
+            border-radius: 8px;
+
+            text-decoration: none;
+
+            font-size: 13px;
+
+            font-weight: 700;
+
+            transition: .3s;
+        }
+
+
+        .outline-btn:hover {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #4f46e5,
+                    #7c3aed
+                );
+
+            color: white;
+
+            transform:
+                translateY(-3px);
+
+            box-shadow:
+                0 10px 25px
+                rgba(79,70,229,.25);
+        }
+
+
+
+        /* =====================================================
+           POPULAR RIBBON
+        ===================================================== */
+
+        .popular {
+
+            position: absolute;
+
+            right: -40px;
+
+            top: 22px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #4f46e5,
+                    #7c3aed
+                );
+
+            color: white;
+
+            padding:
+                8px 45px;
+
+            transform:
+                rotate(45deg);
+
+            font-size: 10px;
+
+            font-weight: 800;
+
+            letter-spacing: 1px;
+
+            box-shadow:
+                0 5px 15px
+                rgba(79,70,229,.25);
+        }
+
+
+
+        /* =====================================================
+           FEATURE SECTION
+        ===================================================== */
+
+        .feature-section {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #ffffff,
+                    #f8fafc
+                );
+
+            position: relative;
+
+            overflow: hidden;
+
+            border-top:
+                1px solid #f1f5f9;
+
+            border-bottom:
+                1px solid #f1f5f9;
+        }
+
+
+        .feature-section::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 400px;
+
+            height: 400px;
+
+            border-radius: 50%;
+
+            background:
+                radial-gradient(
+                    circle,
+                    rgba(99,102,241,.07),
+                    transparent 70%
+                );
+
+            left: -150px;
+
+            top: -150px;
+        }
+
+
+        .feature-card {
+
+            background:
+                rgba(255,255,255,.9);
+
+            backdrop-filter:
+                blur(10px);
+
+            padding: 28px;
+
+            border-radius: 18px;
+
+            border:
+                1px solid #e2e8f0;
+
+            transition:
+                transform .35s,
+                box-shadow .35s;
+        }
+
+
+        .feature-card:hover {
+
+            transform:
+                translateY(-8px);
+
+            box-shadow:
+                0 20px 40px
+                rgba(15,23,42,.08);
+
+            border-color:
+                #c7d2fe;
+        }
+
+
+        .feature-card h3 {
+
+            color: #0f172a;
+
             margin-bottom: 10px;
         }
 
-        .course-badge {
-            display: inline-block;
-            padding: 6px 12px;
-            background: #eef2ff;
-            color: #4338ca;
-            border-radius: 20px;
-            font-size: 11px;
-            font-weight: bold;
-        }
 
-        .course-card h2 {
-            font-size: 24px;
-            margin: 15px 0 10px;
-        }
+        .feature-card p {
 
-        .course-card p {
             color: #64748b;
+
             line-height: 1.7;
         }
 
-        .course-tech {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 7px;
-            margin: 18px 0;
-        }
 
-        .course-tech span {
-            background: #f1f5f9;
-            padding: 6px 9px;
-            border-radius: 6px;
-            font-size: 11px;
-            color: #334155;
-        }
 
-        .course-meta {
-            display: flex;
-            justify-content: space-between;
-            border-top: 1px solid #e5e7eb;
-            padding-top: 15px;
-            margin-top: 15px;
-            font-size: 13px;
-            color: #64748b;
-        }
+        /* =====================================================
+           CTA
+        ===================================================== */
 
-        .course-buttons {
-            display: flex;
-            gap: 10px;
-            flex-wrap: wrap;
-            margin-top: 20px;
-        }
+        .cta {
 
-        .outline-btn {
-            display: inline-block;
-            padding: 11px 16px;
-            border: 1px solid #4f46e5;
-            color: #4f46e5;
-            border-radius: 7px;
-            text-decoration: none;
-            font-size: 13px;
-            font-weight: 600;
-        }
+            position: relative;
 
-        .outline-btn:hover {
-            background: #4f46e5;
+            overflow: hidden;
+
+            background:
+                radial-gradient(
+                    circle at 20% 20%,
+                    rgba(129,140,248,.3),
+                    transparent 25%
+                ),
+                radial-gradient(
+                    circle at 80% 80%,
+                    rgba(168,85,247,.3),
+                    transparent 25%
+                ),
+                linear-gradient(
+                    135deg,
+                    #111827,
+                    #312e81
+                );
+
             color: white;
+
+            text-align: center;
+
+            padding:
+                90px 8%;
         }
 
-        .popular {
+
+        .cta::before {
+
+            content: "";
+
             position: absolute;
-            right: -35px;
-            top: 20px;
-            background: #4f46e5;
-            color: white;
-            padding: 7px 40px;
-            transform: rotate(45deg);
-            font-size: 10px;
-            font-weight: bold;
+
+            width: 250px;
+
+            height: 250px;
+
+            border:
+                1px solid
+                rgba(255,255,255,.1);
+
+            border-radius: 50%;
+
+            left: 10%;
+
+            top: 10%;
+
+            animation:
+                floatCircle 6s
+                ease-in-out infinite;
         }
 
-        .feature-section {
-            background: #f8fafc;
+
+        @keyframes floatCircle {
+
+            0%,100% {
+                transform:
+                    translateY(0);
+            }
+
+            50% {
+                transform:
+                    translateY(-25px);
+            }
+
         }
 
-        .feature-card {
-            background: white;
-            padding: 25px;
-            border-radius: 14px;
-            border: 1px solid #e5e7eb;
+
+        .cta > * {
+
+            position: relative;
+
+            z-index: 2;
+        }
+
+
+        .cta h2 {
+
+            font-size:
+                clamp(30px, 5vw, 48px);
+
+            margin-bottom: 15px;
+        }
+
+
+        .cta h2 span {
+
+            color:
+                #a5b4fc;
+        }
+
+
+        .cta p {
+
+            color:
+                #cbd5e1;
+
+            max-width:
+                650px;
+
+            margin:
+                0 auto 25px;
+
+            line-height: 1.7;
+        }
+
+
+
+        /* =====================================================
+           MOBILE
+        ===================================================== */
+
+        @media (max-width: 768px) {
+
+            .courses-hero {
+
+                padding:
+                    75px 6%;
+            }
+
+
+            .courses-hero h1 {
+
+                letter-spacing:
+                    -1px;
+            }
+
+
+            .course-card {
+
+                padding:
+                    24px;
+            }
+
+
+            .course-card h2 {
+
+                font-size:
+                    22px;
+            }
+
+
+            .course-meta {
+
+                justify-content:
+                    flex-start;
+            }
+
+
+            .course-buttons {
+
+                flex-direction:
+                    column;
+            }
+
+
+            .course-buttons .btn,
+            .outline-btn {
+
+                width: 100%;
+
+                text-align:
+                    center;
+            }
+
+
+            .popular {
+
+                font-size:
+                    8px;
+            }
+
         }
 
     </style>
 
 </head>
 
+
 <body>
 
 
-<!-- HEADER -->
+<!-- =====================================================
+     HEADER
+===================================================== -->
 
-<header>
+<header class="header">
 
-    <a class="logo" href="index.html">
-        CodeMaster <span>Academy</span>
+    <a href="index.html" class="logo">
+
+      <span class="webengine">Webengine</span><span class="creation">creation</span>
+
     </a>
 
-    <button id="menuBtn">☰</button>
+
+    <button id="menuBtn"
+            class="menu-btn">
+
+        ☰
+
+    </button>
+
 
     <nav id="nav">
 
-        <a href="index.html">Home</a>
+        <a href="index.html">
+            Home
+        </a>
 
-        <a href="courses.html">Courses</a>
+        <a href="courses.html">
+            Courses
+        </a>
 
-        <a href="about.html">About</a>
+        <a href="about.html">
+            About
+        </a>
 
-        <a href="contact.html">Contact</a>
+        <a href="contact.html">
+            Contact
+        </a>
 
-        <a class="btn" href="contact.html">
-            Enroll Now
+        <a href="courses.html"
+           class="nav-btn">
+
+            Start Learning
+
         </a>
 
     </nav>
@@ -185,48 +1127,77 @@
 </header>
 
 
-<!-- HERO -->
+
+<!-- =====================================================
+     HERO
+===================================================== -->
 
 <section class="courses-hero">
 
-    <small>CAREER-FOCUSED PROGRAMS</small>
+    <small>
+        🚀 CAREER-FOCUSED PROGRAMS
+    </small>
+
 
     <h1>
-        Learn. <span>Build.</span> Get Job Ready.
+
+        Learn.
+        <span>Build.</span>
+        Get Job Ready.
+
     </h1>
 
+
     <p>
+
         Master Full Stack Development, Automation Testing
         and Generative AI through practical training,
         real-world projects and modern technologies.
+
     </p>
 
 </section>
 
 
-<!-- COURSES -->
 
-<section>
+<!-- =====================================================
+     COURSES
+===================================================== -->
 
-    <div class="heading">
+<section class="section">
 
-        <small>OUR PROGRAMS</small>
+    <div class="section-heading">
+
+        <small>
+            OUR PROGRAMS
+        </small>
+
 
         <h2>
-            Choose Your Career Path
+
+            Choose Your
+            <span>Career Path</span>
+
         </h2>
 
+
         <p>
+
             Learn the skills companies are using today.
+
         </p>
 
     </div>
 
 
+
     <div class="grid two">
 
 
-        <!-- JAVA -->
+
+        <!-- =================================================
+             JAVA
+        ================================================== -->
 
         <article class="course-card">
 
@@ -234,28 +1205,38 @@
                 POPULAR
             </span>
 
+
             <div class="course-icon">
                 ☕
             </div>
+
 
             <span class="course-badge">
                 JAVA + AI
             </span>
 
+
             <h2>
+
                 Java Full Stack Developer
                 + AI Engineering
+
             </h2>
 
+
             <p>
+
                 Become a professional Java Full Stack
                 Developer by learning Java, Spring Boot,
                 React, Microservices, Cloud and AI.
+
             </p>
+
 
             <div class="course-tech">
 
                 <span>Core Java</span>
+                <span>DSA</span>
                 <span>Spring Boot</span>
                 <span>Hibernate</span>
                 <span>REST API</span>
@@ -272,15 +1253,23 @@
 
             </div>
 
+
             <div class="course-meta">
 
-                <span>⏱ 6 Months</span>
+                <span>
+                    ⏱ 6 Months
+                </span>
 
-                <span>🎓 Certificate</span>
+                <span>
+                    🎓 Certificate
+                </span>
 
-                <span>💻 Projects</span>
+                <span>
+                    💻 Projects
+                </span>
 
             </div>
+
 
             <div class="course-buttons">
 
@@ -290,6 +1279,7 @@
                     View Full Course
 
                 </a>
+
 
                 <a class="outline-btn"
                    href="brochures/java-full-stack-brochure.pdf"
@@ -304,7 +1294,10 @@
         </article>
 
 
-        <!-- PYTHON -->
+
+        <!-- =================================================
+             PYTHON
+        ================================================== -->
 
         <article class="course-card">
 
@@ -312,25 +1305,34 @@
                 🐍
             </div>
 
+
             <span class="course-badge">
                 PYTHON + AI
             </span>
 
+
             <h2>
+
                 Python Full Stack Developer
                 + AI Engineering
+
             </h2>
 
+
             <p>
+
                 Master Python, Django, FastAPI,
                 React, Next.js, GraphQL, Firebase
                 and Generative AI.
+
             </p>
+
 
             <div class="course-tech">
 
                 <span>Python</span>
                 <span>Advanced Python</span>
+                <span>DSA</span>
                 <span>Django</span>
                 <span>FastAPI</span>
                 <span>REST API</span>
@@ -344,15 +1346,23 @@
 
             </div>
 
+
             <div class="course-meta">
 
-                <span>⏱ 6 Months</span>
+                <span>
+                    ⏱ 6 Months
+                </span>
 
-                <span>🎓 Certificate</span>
+                <span>
+                    🎓 Certificate
+                </span>
 
-                <span>💻 Projects</span>
+                <span>
+                    💻 Projects
+                </span>
 
             </div>
+
 
             <div class="course-buttons">
 
@@ -362,6 +1372,7 @@
                     View Full Course
 
                 </a>
+
 
                 <a class="outline-btn"
                    href="brochures/python-full-stack-brochure.pdf"
@@ -376,7 +1387,10 @@
         </article>
 
 
-        <!-- AUTOMATION -->
+
+        <!-- =================================================
+             AUTOMATION
+        ================================================== -->
 
         <article class="course-card">
 
@@ -384,19 +1398,27 @@
                 🧪
             </div>
 
+
             <span class="course-badge">
                 TESTING + AI
             </span>
 
+
             <h2>
+
                 Automation Test Engineer
+
             </h2>
 
+
             <p>
+
                 Build professional automation frameworks
                 using Selenium, Playwright, PyTest,
                 API testing, CI/CD and AI.
+
             </p>
+
 
             <div class="course-tech">
 
@@ -414,15 +1436,23 @@
 
             </div>
 
+
             <div class="course-meta">
 
-                <span>⏱ 3 Months</span>
+                <span>
+                    ⏱ 3 Months
+                </span>
 
-                <span>🎓 Certificate</span>
+                <span>
+                    🎓 Certificate
+                </span>
 
-                <span>💻 Framework</span>
+                <span>
+                    💻 Framework
+                </span>
 
             </div>
+
 
             <div class="course-buttons">
 
@@ -432,6 +1462,7 @@
                     View Full Course
 
                 </a>
+
 
                 <a class="outline-btn"
                    href="brochures/automation-testing-brochure.pdf"
@@ -446,7 +1477,10 @@
         </article>
 
 
-        <!-- AI -->
+
+        <!-- =================================================
+             AI
+        ================================================== -->
 
         <article class="course-card">
 
@@ -454,19 +1488,27 @@
                 🤖
             </div>
 
+
             <span class="course-badge">
                 GENERATIVE AI
             </span>
 
+
             <h2>
+
                 Generative AI Developer
+
             </h2>
 
+
             <p>
+
                 Learn to build production-ready AI
                 applications using Java, Python,
                 Gemini, RAG and AI frameworks.
+
             </p>
+
 
             <div class="course-tech">
 
@@ -483,15 +1525,23 @@
 
             </div>
 
+
             <div class="course-meta">
 
-                <span>⏱ 3 Months</span>
+                <span>
+                    ⏱ 3 Months
+                </span>
 
-                <span>🎓 Certificate</span>
+                <span>
+                    🎓 Certificate
+                </span>
 
-                <span>🤖 AI Projects</span>
+                <span>
+                    🤖 AI Projects
+                </span>
 
             </div>
+
 
             <div class="course-buttons">
 
@@ -501,6 +1551,7 @@
                     View Full Course
 
                 </a>
+
 
                 <a class="outline-btn"
                    href="brochures/generative-ai-brochure.pdf"
@@ -520,16 +1571,25 @@
 </section>
 
 
-<!-- WHAT YOU GET -->
 
-<section class="feature-section">
+<!-- =====================================================
+     WHAT YOU GET
+===================================================== -->
 
-    <div class="heading">
+<section class="feature-section section">
 
-        <small>YOUR LEARNING EXPERIENCE</small>
+    <div class="section-heading">
+
+        <small>
+            YOUR LEARNING EXPERIENCE
+        </small>
+
 
         <h2>
-            More Than Just Online Classes
+
+            More Than Just
+            <span>Online Classes</span>
+
         </h2>
 
     </div>
@@ -537,13 +1597,18 @@
 
     <div class="grid three">
 
+
         <article class="feature-card">
 
-            <h3>💻 Practical Projects</h3>
+            <h3>
+                💻 Practical Projects
+            </h3>
 
             <p>
+
                 Build real applications instead of
                 learning only theoretical concepts.
+
             </p>
 
         </article>
@@ -551,11 +1616,15 @@
 
         <article class="feature-card">
 
-            <h3>🤖 AI Skills</h3>
+            <h3>
+                🤖 AI Skills
+            </h3>
 
             <p>
+
                 Learn how developers integrate
                 Generative AI into modern applications.
+
             </p>
 
         </article>
@@ -563,11 +1632,15 @@
 
         <article class="feature-card">
 
-            <h3>🎯 Interview Preparation</h3>
+            <h3>
+                🎯 Interview Preparation
+            </h3>
 
             <p>
+
                 Practice technical questions,
                 coding problems and project discussions.
+
             </p>
 
         </article>
@@ -575,11 +1648,15 @@
 
         <article class="feature-card">
 
-            <h3>📚 Complete Curriculum</h3>
+            <h3>
+                📚 Complete Curriculum
+            </h3>
 
             <p>
+
                 Beginner to advanced learning path
                 with structured modules.
+
             </p>
 
         </article>
@@ -587,11 +1664,15 @@
 
         <article class="feature-card">
 
-            <h3>🏆 Certification</h3>
+            <h3>
+                🏆 Certification
+            </h3>
 
             <p>
+
                 Receive a course completion certificate
                 after successfully completing the program.
+
             </p>
 
         </article>
@@ -599,55 +1680,91 @@
 
         <article class="feature-card">
 
-            <h3>🚀 Career Focused</h3>
+            <h3>
+                🚀 Career Focused
+            </h3>
 
             <p>
+
                 Learn technologies and development
                 practices used in real projects.
+
             </p>
 
         </article>
+
 
     </div>
 
 </section>
 
 
-<!-- CTA -->
+
+<!-- =====================================================
+     CTA
+===================================================== -->
 
 <section class="cta">
 
     <h2>
+
         Not Sure Which Course Is Right For You?
+
     </h2>
 
+
     <p>
+
         Talk to our team and choose the right
         career path based on your goals.
+
     </p>
+
 
     <a class="btn"
        href="contact.html">
 
-        Talk to Us
+        Talk to Us →
 
     </a>
 
 </section>
 
 
-<!-- FOOTER -->
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
 
 <footer>
 
     <div>
 
-        <a class="logo" href="index.html">
-            CodeMaster <span>Academy</span>
+        <a class="logo"
+           href="index.html">
+
+            <span class="webengine">
+                Webengine
+            </span>
+
+            <span class="creation">
+                creation
+            </span>
+
         </a>
 
+
         <p>
-            Learn. Build. Grow.
+
+            Learn. Build. Innovate.
+
+        </p>
+
+        <p>
+
+            Practical technology training for the
+            next generation of developers.
+
         </p>
 
     </div>
@@ -655,19 +1772,25 @@
 
     <div>
 
-        <h4>Courses</h4>
+        <h4>
+            Courses
+        </h4>
+
 
         <a href="course-details.html?course=java">
             Java Full Stack + AI
         </a>
 
+
         <a href="course-details.html?course=python">
             Python Full Stack + AI
         </a>
 
+
         <a href="course-details.html?course=automation">
             Automation + AI
         </a>
+
 
         <a href="course-details.html?course=ai">
             Generative AI
@@ -678,11 +1801,15 @@
 
     <div>
 
-        <h4>Company</h4>
+        <h4>
+            Company
+        </h4>
+
 
         <a href="about.html">
-            About
+            About Us
         </a>
+
 
         <a href="contact.html">
             Contact
@@ -690,18 +1817,51 @@
 
     </div>
 
+
+    <div>
+
+        <h4>
+            Technologies
+        </h4>
+
+
+        <a href="#">
+            Java
+        </a>
+
+
+        <a href="#">
+            Python
+        </a>
+
+
+        <a href="#">
+            React
+        </a>
+
+
+        <a href="#">
+            AI & Gemini
+        </a>
+
+    </div>
+
 </footer>
+
 
 
 <div class="copy">
 
-    © 2026 CodeMaster Academy.
+    © 2026 Webenginecreation.
     All Rights Reserved.
 
 </div>
 
 
+
 <script src="script.js"></script>
 
+
 </body>
+
 </html>

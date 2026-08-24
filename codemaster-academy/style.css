@@ -1145,5 +1145,144 @@ footer a:hover {
 
         padding: 60px 6%;
     }
+    /* =========================================
+   WEBENGINECREATION PREMIUM LOGO
+========================================= */
+
+.logo {
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0;
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+    font-size: 26px;
+    font-weight: 900;
+    letter-spacing: -1.5px;
+    position: relative;
+    transition: .3s ease;
+}
+
+/* Webengine */
+
+.logo .webengine {
+    color: #111827;
+}
+
+/* creation */
+
+.logo .creation {
+    background: linear-gradient(
+        90deg,
+        #4f46e5,
+        #7c3aed,
+        #06b6d4
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+
+    position: relative;
+}
+
+
+/* small tech underline */
+
+.logo::after {
+    content: "";
+    position: absolute;
+
+    left: 0;
+    bottom: -5px;
+
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        #4f46e5,
+        #7c3aed,
+        #06b6d4
+    );
+
+    transform: scaleX(.35);
+    transform-origin: left;
+
+    transition: .4s ease;
+}
+
+
+/* hover */
+
+.logo:hover {
+    transform: translateY(-2px);
+}
+
+.logo:hover::after {
+    transform: scaleX(1);
+}
+
+
+/* glow on creation */
+
+.logo .creation::after {
+    content: "";
+    position: absolute;
+
+    width: 8px;
+    height: 8px;
+
+    border-radius: 50%;
+
+    background: #06b6d4;
+
+    right: -7px;
+    top: 3px;
+
+    box-shadow:
+        0 0 10px #06b6d4,
+        0 0 20px rgba(6,182,212,.5);
+
+    animation: logoPulse 2s infinite;
+}
+
+
+@keyframes logoPulse {
+
+    0%, 100% {
+        opacity: .5;
+        transform: scale(.8);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+
+}
+
+
+/* =========================================
+   DARK HEADER SUPPORT
+========================================= */
+
+header .logo .webengine {
+    color: #ffffff;
+}
+
+header .logo .creation {
+    background: linear-gradient(
+        90deg,
+        #818cf8,
+        #c084fc,
+        #22d3ee
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+}
 
 }

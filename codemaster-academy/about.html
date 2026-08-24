@@ -1,1 +1,1553 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>About | CodeMaster Academy</title><link rel="stylesheet" href="style.css"></head><body><header><a class="logo" href="index.html">CodeMaster <span>Academy</span></a><button id="menuBtn">☰</button><nav id="nav"><a href="index.html">Home</a><a href="courses.html">Courses</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header><section class="page"><small>ABOUT US</small><h1>Learn Technology by Building It</h1><p>CodeMaster Academy focuses on practical programming, automation and AI skills for modern careers.</p></section><section><div class="grid three"><article><h3>1000+ Students</h3><p>Practical learning for aspiring developers and testers.</p></article><article><h3>100+ Projects</h3><p>Hands-on projects based on real development scenarios.</p></article><article><h3>Career Focused</h3><p>Interview preparation and industry-ready skills.</p></article></div></section><section><h2>Our Approach</h2><p class="lead">We combine fundamentals, hands-on coding, real-world projects, interview preparation and modern AI development so students can move from learning concepts to building applications.</p></section><footer><div><a class="logo" href="index.html">CodeMaster <span>Academy</span></a><p>Learn. Build. Grow.</p></div><div><h4>Courses</h4><a href="courses.html">Java</a><a href="courses.html">Python</a><a href="courses.html">Automation</a></div><div><h4>Company</h4><a href="about.html">About</a><a href="contact.html">Contact</a></div></footer><div class="copy">© 2026 CodeMaster Academy.</div><script src="script.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>About Us | Webenginecreation</title>
+
+    <meta name="description"
+          content="Learn about Webenginecreation and our practical Java, Python, Automation and Generative AI training programs.">
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <style>
+
+        /* =====================================================
+           ABOUT PAGE - WEBENGINECREATION
+           SAME WHITE THEME AS INDEX PAGE
+        ===================================================== */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: #ffffff;
+            color: #0f172a;
+            overflow-x: hidden;
+        }
+
+
+        /* =====================================================
+           ABOUT HERO
+        ===================================================== */
+
+        .about-hero {
+
+            position: relative;
+
+            padding: 100px 8%;
+
+            background:
+                radial-gradient(
+                    circle at 15% 20%,
+                    rgba(99,102,241,.10),
+                    transparent 30%
+                ),
+                radial-gradient(
+                    circle at 85% 70%,
+                    rgba(168,85,247,.08),
+                    transparent 30%
+                ),
+                #ffffff;
+
+            text-align: center;
+
+            overflow: hidden;
+        }
+
+
+        /* Decorative glow */
+
+        .about-hero::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 350px;
+            height: 350px;
+
+            border-radius: 50%;
+
+            background:
+                radial-gradient(
+                    circle,
+                    rgba(99,102,241,.10),
+                    transparent 70%
+                );
+
+            top: -150px;
+            left: -100px;
+
+            animation: floatGlow 6s ease-in-out infinite;
+        }
+
+
+        .about-hero::after {
+
+            content: "";
+
+            position: absolute;
+
+            width: 300px;
+            height: 300px;
+
+            border-radius: 50%;
+
+            background:
+                radial-gradient(
+                    circle,
+                    rgba(168,85,247,.08),
+                    transparent 70%
+                );
+
+            right: -100px;
+            bottom: -150px;
+
+            animation: floatGlow 7s ease-in-out infinite reverse;
+        }
+
+
+        @keyframes floatGlow {
+
+            0%,100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-25px);
+            }
+
+        }
+
+
+        .about-hero > * {
+
+            position: relative;
+
+            z-index: 2;
+        }
+
+
+        .about-label {
+
+            display: inline-block;
+
+            padding: 8px 18px;
+
+            border-radius: 50px;
+
+            background: #eef2ff;
+
+            border: 1px solid #c7d2fe;
+
+            color: #4f46e5;
+
+            font-size: 12px;
+
+            font-weight: 800;
+
+            letter-spacing: 2px;
+
+            animation: badgePulse 2s infinite;
+        }
+
+
+        @keyframes badgePulse {
+
+            0%,100% {
+                box-shadow:
+                    0 0 0 rgba(99,102,241,0);
+            }
+
+            50% {
+                box-shadow:
+                    0 0 25px rgba(99,102,241,.15);
+            }
+
+        }
+
+
+        .about-hero h1 {
+
+            font-size:
+                clamp(38px, 6vw, 68px);
+
+            line-height: 1.08;
+
+            margin: 25px auto 20px;
+
+            font-weight: 800;
+
+            letter-spacing: -2px;
+
+            max-width: 900px;
+        }
+
+
+        .about-hero h1 span {
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #4f46e5,
+                    #7c3aed,
+                    #0284c7
+                );
+
+            -webkit-background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+
+            background-size: 200%;
+
+            animation:
+                gradientMove 4s ease infinite;
+        }
+
+
+        @keyframes gradientMove {
+
+            0% {
+                background-position: 0%;
+            }
+
+            50% {
+                background-position: 100%;
+            }
+
+            100% {
+                background-position: 0%;
+            }
+
+        }
+
+
+        .about-hero p {
+
+            max-width: 760px;
+
+            margin: auto;
+
+            color: #64748b;
+
+            line-height: 1.8;
+
+            font-size: 17px;
+        }
+
+
+        /* =====================================================
+           ABOUT INTRO
+        ===================================================== */
+
+        .about-intro {
+
+            padding: 80px 8%;
+
+            background: #ffffff;
+        }
+
+
+        .about-container {
+
+            max-width: 1150px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                1.1fr .9fr;
+
+            gap: 60px;
+
+            align-items: center;
+        }
+
+
+        .about-content h2 {
+
+            font-size:
+                clamp(30px, 4vw, 44px);
+
+            margin-bottom: 18px;
+
+            color: #0f172a;
+        }
+
+
+        .about-content h2 span {
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #4f46e5,
+                    #7c3aed
+                );
+
+            -webkit-background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+        }
+
+
+        .about-content p {
+
+            color: #64748b;
+
+            line-height: 1.8;
+
+            margin-bottom: 18px;
+        }
+
+
+        /* =====================================================
+           TECHNOLOGY CARD
+        ===================================================== */
+
+        .technology-card {
+
+            position: relative;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    #ffffff,
+                    #f8fafc
+                );
+
+            border: 1px solid #e2e8f0;
+
+            border-radius: 24px;
+
+            padding: 30px;
+
+            box-shadow:
+                0 15px 50px rgba(15,23,42,.07);
+
+            overflow: hidden;
+
+            transition:
+                transform .4s,
+                box-shadow .4s;
+        }
+
+
+        .technology-card:hover {
+
+            transform: translateY(-8px);
+
+            box-shadow:
+                0 25px 60px rgba(79,70,229,.12);
+        }
+
+
+        .technology-card::before {
+
+            content: "";
+
+            position: absolute;
+
+            top: 0;
+            left: -100%;
+
+            width: 100%;
+            height: 3px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    transparent,
+                    #4f46e5,
+                    #a855f7,
+                    transparent
+                );
+
+            transition: .6s;
+        }
+
+
+        .technology-card:hover::before {
+
+            left: 100%;
+        }
+
+
+        .technology-card h3 {
+
+            margin-top: 0;
+
+            font-size: 24px;
+
+            color: #0f172a;
+        }
+
+
+        .technology-list {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, 1fr);
+
+            gap: 12px;
+
+            margin-top: 20px;
+        }
+
+
+        .technology-list div {
+
+            padding: 12px;
+
+            background: #f8fafc;
+
+            border: 1px solid #e2e8f0;
+
+            border-radius: 10px;
+
+            color: #334155;
+
+            font-size: 13px;
+
+            transition: .3s;
+        }
+
+
+        .technology-list div:hover {
+
+            background: #eef2ff;
+
+            border-color: #c7d2fe;
+
+            transform: translateY(-3px);
+        }
+
+
+        /* =====================================================
+           STATS
+        ===================================================== */
+
+        .about-stats {
+
+            padding: 70px 8%;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #f8fafc,
+                    #eef2ff
+                );
+        }
+
+
+        .stats-grid {
+
+            max-width: 1100px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(4, 1fr);
+
+            gap: 20px;
+        }
+
+
+        .about-stat {
+
+            text-align: center;
+
+            background: white;
+
+            border: 1px solid #e2e8f0;
+
+            border-radius: 18px;
+
+            padding: 30px 20px;
+
+            transition:
+                transform .35s,
+                box-shadow .35s;
+        }
+
+
+        .about-stat:hover {
+
+            transform: translateY(-8px);
+
+            box-shadow:
+                0 20px 40px rgba(15,23,42,.08);
+        }
+
+
+        .about-stat h2 {
+
+            margin: 0;
+
+            font-size: 38px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #4f46e5,
+                    #7c3aed
+                );
+
+            -webkit-background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+        }
+
+
+        .about-stat p {
+
+            margin-top: 8px;
+
+            color: #64748b;
+
+            font-size: 14px;
+        }
+
+
+        /* =====================================================
+           OUR APPROACH
+        ===================================================== */
+
+        .approach-section {
+
+            padding: 90px 8%;
+
+            background: #ffffff;
+        }
+
+
+        .section-heading {
+
+            text-align: center;
+
+            max-width: 750px;
+
+            margin:
+                0 auto 50px;
+        }
+
+
+        .section-heading small {
+
+            color: #4f46e5;
+
+            font-weight: 800;
+
+            letter-spacing: 2px;
+
+            font-size: 12px;
+        }
+
+
+        .section-heading h2 {
+
+            font-size:
+                clamp(30px, 4vw, 45px);
+
+            margin: 15px 0;
+
+            color: #0f172a;
+        }
+
+
+        .section-heading h2 span {
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #4f46e5,
+                    #7c3aed
+                );
+
+            -webkit-background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+        }
+
+
+        .section-heading p {
+
+            color: #64748b;
+
+            line-height: 1.8;
+        }
+
+
+        .approach-grid {
+
+            max-width: 1100px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 25px;
+        }
+
+
+        .approach-card {
+
+            position: relative;
+
+            padding: 30px;
+
+            border-radius: 20px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    #ffffff,
+                    #f8fafc
+                );
+
+            border: 1px solid #e2e8f0;
+
+            transition:
+                transform .35s,
+                box-shadow .35s;
+        }
+
+
+        .approach-card:hover {
+
+            transform: translateY(-10px);
+
+            box-shadow:
+                0 20px 45px rgba(79,70,229,.10);
+
+            border-color: #c7d2fe;
+        }
+
+
+        .approach-icon {
+
+            width: 55px;
+            height: 55px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            border-radius: 15px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #eef2ff,
+                    #f5f3ff
+                );
+
+            font-size: 25px;
+
+            margin-bottom: 20px;
+        }
+
+
+        .approach-card h3 {
+
+            color: #0f172a;
+
+            margin-bottom: 10px;
+        }
+
+
+        .approach-card p {
+
+            color: #64748b;
+
+            line-height: 1.7;
+
+            font-size: 14px;
+        }
+
+
+        /* =====================================================
+           MISSION
+        ===================================================== */
+
+        .mission-section {
+
+            padding: 80px 8%;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #f8fafc,
+                    #eef2ff
+                );
+        }
+
+
+        .mission-box {
+
+            max-width: 1050px;
+
+            margin: auto;
+
+            text-align: center;
+
+            background: white;
+
+            border: 1px solid #e2e8f0;
+
+            border-radius: 25px;
+
+            padding: 50px;
+
+            box-shadow:
+                0 15px 50px rgba(15,23,42,.06);
+        }
+
+
+        .mission-box h2 {
+
+            font-size: 34px;
+
+            margin-bottom: 18px;
+
+            color: #0f172a;
+        }
+
+
+        .mission-box h2 span {
+
+            color: #4f46e5;
+        }
+
+
+        .mission-box p {
+
+            max-width: 800px;
+
+            margin: auto;
+
+            color: #64748b;
+
+            line-height: 1.8;
+        }
+
+
+        /* =====================================================
+           CTA
+        ===================================================== */
+
+        .about-cta {
+
+            position: relative;
+
+            overflow: hidden;
+
+            text-align: center;
+
+            padding: 90px 8%;
+
+            color: white;
+
+            background:
+                radial-gradient(
+                    circle at 20% 20%,
+                    rgba(129,140,248,.25),
+                    transparent 25%
+                ),
+                radial-gradient(
+                    circle at 80% 80%,
+                    rgba(168,85,247,.25),
+                    transparent 25%
+                ),
+                linear-gradient(
+                    135deg,
+                    #111827,
+                    #312e81
+                );
+        }
+
+
+        .about-cta h2 {
+
+            font-size:
+                clamp(30px, 5vw, 48px);
+
+            margin-bottom: 15px;
+        }
+
+
+        .about-cta h2 span {
+
+            color: #a5b4fc;
+        }
+
+
+        .about-cta p {
+
+            color: #cbd5e1;
+
+            max-width: 650px;
+
+            margin:
+                0 auto 30px;
+
+            line-height: 1.7;
+        }
+
+
+        /* =====================================================
+           MOBILE
+        ===================================================== */
+
+        @media (max-width: 900px) {
+
+            .about-container {
+
+                grid-template-columns: 1fr;
+            }
+
+            .stats-grid {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+            }
+
+            .approach-grid {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+            }
+
+        }
+
+
+        @media (max-width: 600px) {
+
+            .about-hero {
+
+                padding: 75px 6%;
+            }
+
+
+            .about-hero h1 {
+
+                letter-spacing: -1px;
+            }
+
+
+            .about-intro,
+            .approach-section,
+            .mission-section {
+
+                padding: 65px 6%;
+            }
+
+
+            .stats-grid {
+
+                grid-template-columns: 1fr 1fr;
+
+                gap: 12px;
+            }
+
+
+            .about-stat {
+
+                padding: 22px 10px;
+            }
+
+
+            .about-stat h2 {
+
+                font-size: 30px;
+            }
+
+
+            .approach-grid {
+
+                grid-template-columns: 1fr;
+            }
+
+
+            .technology-list {
+
+                grid-template-columns: 1fr;
+            }
+
+
+            .mission-box {
+
+                padding: 30px 20px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header class="header">
+
+    <a href="index.html"
+       class="logo">
+
+        <span class="webengine">
+            Webengine
+        </span>
+
+        <span class="creation">
+            creation
+        </span>
+
+    </a>
+
+
+    <button id="menuBtn"
+            class="menu-btn">
+
+        ☰
+
+    </button>
+
+
+    <nav id="nav">
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="courses.html">
+            Courses
+        </a>
+
+        <a href="about.html">
+            About
+        </a>
+
+        <a href="contact.html">
+            Contact
+        </a>
+
+        <a href="courses.html"
+           class="nav-btn">
+
+            Start Learning
+
+        </a>
+
+    </nav>
+
+</header>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="about-hero">
+
+    <div class="about-label">
+
+        ✦ ABOUT WEBENGINECREATION
+
+    </div>
+
+
+    <h1>
+
+        Learn Technology.
+        <span>Build Your Future.</span>
+
+    </h1>
+
+
+    <p>
+
+        Webenginecreation is a practical technology
+        training platform focused on Java, Python,
+        Automation, Full Stack Development and
+        Generative AI.
+
+    </p>
+
+</section>
+
+
+
+<!-- =====================================================
+     ABOUT INTRO
+===================================================== -->
+
+<section class="about-intro">
+
+    <div class="about-container">
+
+
+        <div class="about-content">
+
+            <small class="about-label">
+
+                WHO WE ARE
+
+            </small>
+
+
+            <h2>
+
+                Learn by
+                <span>Building Real Projects</span>
+
+            </h2>
+
+
+            <p>
+
+                At Webenginecreation, we believe that
+                technology is best learned by building
+                real applications.
+
+            </p>
+
+
+            <p>
+
+                Our courses combine programming fundamentals,
+                practical coding, real-world projects,
+                interview preparation and modern AI
+                technologies.
+
+            </p>
+
+
+            <p>
+
+                Whether you are starting your programming
+                journey or looking to upgrade your existing
+                skills, our structured learning paths help
+                you progress from beginner to industry-ready
+                developer.
+
+            </p>
+
+
+            <a href="courses.html"
+               class="btn primary-btn">
+
+                Explore Courses →
+
+            </a>
+
+        </div>
+
+
+
+        <!-- TECHNOLOGIES -->
+
+        <div class="technology-card">
+
+            <h3>
+
+                🚀 Technologies You Can Learn
+
+            </h3>
+
+
+            <div class="technology-list">
+
+                <div>☕ Java</div>
+
+                <div>🐍 Python</div>
+
+                <div>⚛️ React.js</div>
+
+                <div>▲ Next.js</div>
+
+                <div>🌱 Spring Boot</div>
+
+                <div>🧪 Selenium</div>
+
+                <div>🤖 Generative AI</div>
+
+                <div>☁️ AWS</div>
+
+                <div>🐳 Docker</div>
+
+                <div>🗄️ MySQL</div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     STATS
+===================================================== -->
+
+<section class="about-stats">
+
+    <div class="stats-grid">
+
+
+        <div class="about-stat">
+
+            <h2>1000+</h2>
+
+            <p>
+                Students Learning
+            </p>
+
+        </div>
+
+
+        <div class="about-stat">
+
+            <h2>100+</h2>
+
+            <p>
+                Practical Projects
+            </p>
+
+        </div>
+
+
+        <div class="about-stat">
+
+            <h2>130+</h2>
+
+            <p>
+                Training Sessions
+            </p>
+
+        </div>
+
+
+        <div class="about-stat">
+
+            <h2>100%</h2>
+
+            <p>
+                Practical Learning
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     OUR APPROACH
+===================================================== -->
+
+<section class="approach-section">
+
+    <div class="section-heading">
+
+        <small>
+            OUR APPROACH
+        </small>
+
+
+        <h2>
+
+            More Than Just
+            <span>Online Classes</span>
+
+        </h2>
+
+
+        <p>
+
+            We focus on helping students understand,
+            practice and apply technology in real
+            development scenarios.
+
+        </p>
+
+    </div>
+
+
+
+    <div class="approach-grid">
+
+
+        <article class="approach-card">
+
+            <div class="approach-icon">
+                🎯
+            </div>
+
+            <h3>
+                Strong Fundamentals
+            </h3>
+
+            <p>
+
+                Build a strong foundation in programming,
+                object-oriented concepts, databases,
+                APIs and development practices.
+
+            </p>
+
+        </article>
+
+
+
+        <article class="approach-card">
+
+            <div class="approach-icon">
+                💻
+            </div>
+
+            <h3>
+                Hands-On Coding
+            </h3>
+
+            <p>
+
+                Write code regularly and solve practical
+                programming problems instead of learning
+                only through theory.
+
+            </p>
+
+        </article>
+
+
+
+        <article class="approach-card">
+
+            <div class="approach-icon">
+                🚀
+            </div>
+
+            <h3>
+                Real Projects
+            </h3>
+
+            <p>
+
+                Build applications similar to projects
+                developers work on in real software
+                companies.
+
+            </p>
+
+        </article>
+
+
+
+        <article class="approach-card">
+
+            <div class="approach-icon">
+                🤖
+            </div>
+
+            <h3>
+                AI Skills
+            </h3>
+
+            <p>
+
+                Learn how modern developers integrate
+                Gemini, AI APIs, RAG, chatbots and
+                AI agents into applications.
+
+            </p>
+
+        </article>
+
+
+
+        <article class="approach-card">
+
+            <div class="approach-icon">
+                🧠
+            </div>
+
+            <h3>
+                DSA & Problem Solving
+            </h3>
+
+            <p>
+
+                Practice Data Structures and Algorithms
+                to improve logical thinking and prepare
+                for technical interviews.
+
+            </p>
+
+        </article>
+
+
+
+        <article class="approach-card">
+
+            <div class="approach-icon">
+                🎓
+            </div>
+
+            <h3>
+                Career Preparation
+            </h3>
+
+            <p>
+
+                Prepare for interviews through coding
+                questions, project discussions, GitHub
+                and resume preparation.
+
+            </p>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     MISSION
+===================================================== -->
+
+<section class="mission-section">
+
+    <div class="mission-box">
+
+        <h2>
+
+            Our Mission:
+            <span>Build Industry-Ready Developers</span>
+
+        </h2>
+
+
+        <p>
+
+            Our goal is simple — help learners move
+            from watching tutorials to actually building
+            applications.
+
+            <br><br>
+
+            We want every learner to finish their training
+            with practical coding experience, real projects,
+            modern technology knowledge and the confidence
+            to face technical interviews.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CTA
+===================================================== -->
+
+<section class="about-cta">
+
+    <h2>
+
+        Ready to Start
+        <span>Your Journey?</span>
+
+    </h2>
+
+
+    <p>
+
+        Choose your career path and start learning
+        Java, Python, Automation or Generative AI
+        with Webenginecreation.
+
+    </p>
+
+
+    <a href="courses.html"
+       class="btn primary-btn">
+
+        Explore All Courses →
+
+    </a>
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+    <div>
+
+        <a class="logo"
+           href="index.html">
+
+            <span class="webengine">
+                Webengine
+            </span>
+
+            <span class="creation">
+                creation
+            </span>
+
+        </a>
+
+
+        <p>
+
+            Learn. Build. Innovate.
+
+        </p>
+
+
+        <p>
+
+            Practical technology training for
+            the next generation of developers.
+
+        </p>
+
+    </div>
+
+
+
+    <div>
+
+        <h4>
+            Courses
+        </h4>
+
+
+        <a href="courses.html">
+            Java Full Stack
+        </a>
+
+        <a href="courses.html">
+            Python Full Stack
+        </a>
+
+        <a href="courses.html">
+            Automation Testing
+        </a>
+
+        <a href="courses.html">
+            Generative AI
+        </a>
+
+    </div>
+
+
+
+    <div>
+
+        <h4>
+            Company
+        </h4>
+
+
+        <a href="about.html">
+            About Us
+        </a>
+
+        <a href="contact.html">
+            Contact
+        </a>
+
+        <a href="courses.html">
+            Courses
+        </a>
+
+    </div>
+
+
+
+    <div>
+
+        <h4>
+            Technologies
+        </h4>
+
+
+        <a href="#">
+            Java
+        </a>
+
+        <a href="#">
+            Python
+        </a>
+
+        <a href="#">
+            React
+        </a>
+
+        <a href="#">
+            AI & Gemini
+        </a>
+
+    </div>
+
+</footer>
+
+
+
+<div class="copyright">
+
+    © 2026 Webenginecreation.
+    All Rights Reserved.
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>

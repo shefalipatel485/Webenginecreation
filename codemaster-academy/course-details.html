@@ -4,12 +4,11 @@
 <head>
 
     <meta charset="UTF-8">
-
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
     <title>
-        Course Details | CodeMaster Academy
+        Course Details | Webenginecreation
     </title>
 
     <link rel="stylesheet"
@@ -17,73 +16,288 @@
 
     <style>
 
+        /* =====================================================
+           COURSE DETAILS THEME
+           Matches Webenginecreation index.html
+        ===================================================== */
+
+        body {
+            background: #ffffff;
+            color: #111827;
+        }
+
+        /* =====================================================
+           COURSE HERO
+        ===================================================== */
+
         .course-hero {
-            background: #111827;
-            color: white;
-            padding: 70px 8%;
+            position: relative;
+            overflow: hidden;
+            padding: 85px 8%;
+            background:
+                radial-gradient(circle at 15% 20%,
+                rgba(99,102,241,.12),
+                transparent 30%),
+                radial-gradient(circle at 85% 70%,
+                rgba(139,92,246,.10),
+                transparent 30%),
+                #ffffff;
+
+            border-bottom: 1px solid #eef2ff;
+        }
+
+        .course-hero::before {
+            content: "";
+            position: absolute;
+            width: 350px;
+            height: 350px;
+            border-radius: 50%;
+            background: rgba(99,102,241,.08);
+            filter: blur(80px);
+            right: -100px;
+            top: -120px;
+            animation: heroFloat 7s ease-in-out infinite;
+        }
+
+        .course-hero::after {
+            content: "";
+            position: absolute;
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            background: rgba(168,85,247,.07);
+            filter: blur(70px);
+            left: -100px;
+            bottom: -100px;
+            animation: heroFloat 9s ease-in-out infinite reverse;
+        }
+
+        @keyframes heroFloat {
+
+            0%,100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(25px);
+            }
+
+        }
+
+        .course-hero > * {
+            position: relative;
+            z-index: 2;
+        }
+
+        .course-hero small {
+            color: #6366f1;
+            font-weight: 800;
+            letter-spacing: 2px;
+            font-size: 12px;
         }
 
         .course-hero h1 {
-            font-size: 46px;
-            max-width: 900px;
-            margin: 15px 0;
+            font-size: clamp(36px, 5vw, 58px);
+            max-width: 950px;
+            margin: 18px 0;
+            line-height: 1.08;
+            letter-spacing: -1.5px;
         }
 
         .course-hero p {
-            max-width: 800px;
-            color: #cbd5e1;
-            line-height: 1.8;
+            max-width: 850px;
+            color: #64748b;
+            line-height: 1.9;
+            font-size: 17px;
         }
+
+
+        /* =====================================================
+           HERO BUTTONS
+        ===================================================== */
 
         .hero-buttons {
             display: flex;
-            gap: 12px;
+            gap: 14px;
             flex-wrap: wrap;
-            margin-top: 25px;
+            margin-top: 30px;
         }
 
         .outline-light {
-            display: inline-block;
-            padding: 12px 20px;
-            border: 1px solid #818cf8;
-            color: #c7d2fe;
-            border-radius: 7px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 13px 20px;
+
+            border: 1px solid #c7d2fe;
+            color: #4f46e5;
+
+            background: #ffffff;
+
+            border-radius: 10px;
             text-decoration: none;
-            font-weight: 600;
+            font-weight: 700;
+
+            transition: all .3s ease;
         }
+
+        .outline-light:hover {
+            background: #eef2ff;
+            border-color: #6366f1;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(79,70,229,.12);
+        }
+
+
+        /* =====================================================
+           COURSE LAYOUT
+        ===================================================== */
 
         .course-layout {
             display: grid;
-            grid-template-columns: 1fr 330px;
-            gap: 35px;
+            grid-template-columns: minmax(0, 1fr) 330px;
+            gap: 40px;
             align-items: start;
         }
 
+        main h2 {
+            font-size: 30px;
+            letter-spacing: -.5px;
+        }
+
+        main > p {
+            color: #64748b;
+            line-height: 1.7;
+        }
+
+
+        /* =====================================================
+           MODULES
+        ===================================================== */
+
         .module {
+            position: relative;
+
             border: 1px solid #e5e7eb;
-            border-radius: 12px;
-            margin-bottom: 12px;
-            background: white;
+            border-radius: 14px;
+
+            margin-bottom: 14px;
+
+            background: #ffffff;
+
             overflow: hidden;
+
+            transition:
+                transform .3s ease,
+                box-shadow .3s ease,
+                border-color .3s ease;
+        }
+
+        .module:hover {
+            transform: translateY(-3px);
+            border-color: #c7d2fe;
+
+            box-shadow:
+                0 15px 35px rgba(15,23,42,.08);
+        }
+
+        .module::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+
+            background: linear-gradient(
+                180deg,
+                #6366f1,
+                #8b5cf6
+            );
+
+            opacity: 0;
+            transition: .3s;
+        }
+
+        .module:hover::before {
+            opacity: 1;
         }
 
         .module button {
             width: 100%;
-            padding: 20px;
+
+            padding: 20px 22px;
+
             border: none;
             background: white;
+
+            color: #111827;
+
             text-align: left;
             cursor: pointer;
+
             font-size: 16px;
-            font-weight: 700;
+            font-weight: 750;
+
             display: flex;
             justify-content: space-between;
+            align-items: center;
+
+            transition: .3s;
+        }
+
+        .module button:hover {
+            color: #4f46e5;
+            background: #fafaff;
+        }
+
+        .module button span:last-child {
+            width: 30px;
+            height: 30px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 50%;
+
+            background: #eef2ff;
+            color: #4f46e5;
+
+            font-size: 18px;
+
+            transition: .3s;
         }
 
         .module-content {
             display: none;
-            padding: 0 20px 20px;
+
+            padding: 0 25px 23px;
+
             color: #64748b;
+
+            background:
+                linear-gradient(
+                    180deg,
+                    #ffffff,
+                    #fafbff
+                );
+
+            animation: moduleOpen .3s ease;
+        }
+
+        @keyframes moduleOpen {
+
+            from {
+                opacity: 0;
+                transform: translateY(-5px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
         }
 
         .module-content.active {
@@ -93,37 +307,84 @@
         .module-content ul {
             padding-left: 20px;
             line-height: 1.9;
+            margin-bottom: 0;
         }
 
+        .module-content li {
+            margin: 5px 0;
+            transition: .2s;
+        }
+
+        .module-content li:hover {
+            color: #4f46e5;
+            transform: translateX(4px);
+        }
+
+
+        /* =====================================================
+           SIDEBAR
+        ===================================================== */
+
         .course-sidebar {
-            background: white;
+            background: #ffffff;
+
             border: 1px solid #e5e7eb;
-            padding: 25px;
-            border-radius: 15px;
+
+            padding: 28px;
+
+            border-radius: 18px;
+
             position: sticky;
             top: 20px;
+
+            box-shadow:
+                0 15px 40px rgba(15,23,42,.06);
+
+            transition: .3s;
+        }
+
+        .course-sidebar:hover {
+            box-shadow:
+                0 20px 50px rgba(79,70,229,.10);
+
+            border-color: #c7d2fe;
+        }
+
+        .course-sidebar small {
+            color: #6366f1;
+            font-weight: 800;
+            letter-spacing: 1px;
         }
 
         .price {
-            font-size: 32px;
-            font-weight: 800;
+            font-size: 34px;
+            font-weight: 850;
             color: #111827;
-            margin: 10px 0;
+            margin: 12px 0 2px;
         }
 
         .old-price {
             color: #94a3b8;
             text-decoration: line-through;
-            font-size: 16px;
+            font-size: 15px;
         }
 
         .sidebar-list {
-            margin: 20px 0;
+            margin: 25px 0;
         }
 
         .sidebar-list p {
             font-size: 14px;
-            color: #64748b;
+            color: #475569;
+
+            padding: 8px 0;
+            margin: 0;
+
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .sidebar-list p::first-letter {
+            color: #6366f1;
         }
 
         .full {
@@ -133,33 +394,192 @@
             box-sizing: border-box;
         }
 
+
+        /* =====================================================
+           DOWNLOAD BOX
+        ===================================================== */
+
         .download-box {
-            background: #eef2ff;
-            padding: 18px;
-            border-radius: 10px;
-            margin-top: 15px;
+            background:
+                linear-gradient(
+                    135deg,
+                    #eef2ff,
+                    #f5f3ff
+                );
+
+            border: 1px solid #e0e7ff;
+
+            padding: 20px;
+
+            border-radius: 14px;
+
+            margin-top: 18px;
+        }
+
+        .download-box strong {
+            color: #312e81;
+        }
+
+        .download-box p {
+            color: #64748b;
+            font-size: 13px;
+            line-height: 1.6;
         }
 
         .download-box a {
-            color: #4338ca;
-            font-weight: 700;
+            color: #4f46e5;
+            font-weight: 800;
             text-decoration: none;
         }
 
+        .download-box a:hover {
+            text-decoration: underline;
+        }
+
+
+        /* =====================================================
+           PROJECT CARDS
+        ===================================================== */
+
         .project-card {
-            background: white;
+            background: #ffffff;
+
             border: 1px solid #e5e7eb;
-            padding: 22px;
-            border-radius: 12px;
+
+            padding: 24px;
+
+            border-radius: 15px;
+
+            transition: .3s;
+
+            position: relative;
+            overflow: hidden;
+        }
+
+        .project-card::before {
+            content: "";
+
+            position: absolute;
+
+            width: 100px;
+            height: 100px;
+
+            right: -40px;
+            top: -40px;
+
+            border-radius: 50%;
+
+            background: #eef2ff;
+
+            transition: .4s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-7px);
+
+            border-color: #c7d2fe;
+
+            box-shadow:
+                0 18px 40px rgba(15,23,42,.09);
+        }
+
+        .project-card:hover::before {
+            transform: scale(2);
+            opacity: .6;
+        }
+
+        .project-card h3,
+        .project-card p,
+        .project-icon {
+            position: relative;
+            z-index: 2;
         }
 
         .project-card h3 {
-            margin-top: 0;
+            margin-top: 10px;
+        }
+
+        .project-card p {
+            color: #64748b;
+            line-height: 1.7;
         }
 
         .project-icon {
-            font-size: 30px;
+            font-size: 32px;
         }
+
+
+        /* =====================================================
+           AI SECTION
+        ===================================================== */
+
+        .ai {
+            background:
+                radial-gradient(
+                    circle at top right,
+                    rgba(99,102,241,.10),
+                    transparent 35%
+                ),
+                #ffffff;
+
+            border: 1px solid #e0e7ff;
+
+            padding: 28px;
+
+            border-radius: 18px;
+
+            box-shadow:
+                0 12px 35px rgba(79,70,229,.06);
+
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ai::after {
+            content: "✦";
+
+            position: absolute;
+
+            right: 30px;
+            top: 20px;
+
+            font-size: 50px;
+
+            color: #e0e7ff;
+
+            animation: aiRotate 6s linear infinite;
+        }
+
+        @keyframes aiRotate {
+
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+
+        }
+
+        .ai h3 {
+            color: #312e81;
+        }
+
+        .ai p {
+            color: #64748b;
+            line-height: 1.7;
+        }
+
+        .ai li {
+            margin: 8px 0;
+            color: #475569;
+        }
+
+
+        /* =====================================================
+           FAQ
+        ===================================================== */
 
         .faq-item {
             border-bottom: 1px solid #e5e7eb;
@@ -167,27 +587,114 @@
 
         .faq-question {
             width: 100%;
-            padding: 18px 0;
+
+            padding: 19px 0;
+
             border: none;
             background: none;
+
             text-align: left;
-            font-weight: 700;
+
+            color: #111827;
+
+            font-weight: 750;
+
             cursor: pointer;
+
             font-size: 15px;
+
+            transition: .2s;
+        }
+
+        .faq-question:hover {
+            color: #4f46e5;
         }
 
         .faq-answer {
             display: none;
+
             padding-bottom: 18px;
+
             color: #64748b;
+
             line-height: 1.7;
+
+            animation: faqOpen .25s ease;
+        }
+
+        @keyframes faqOpen {
+
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+
         }
 
         .faq-answer.active {
             display: block;
         }
 
-        @media(max-width:800px) {
+
+        /* =====================================================
+           CTA
+        ===================================================== */
+
+        .cta {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta::before {
+            content: "";
+
+            position: absolute;
+
+            width: 250px;
+            height: 250px;
+
+            border-radius: 50%;
+
+            background: rgba(99,102,241,.10);
+
+            filter: blur(70px);
+
+            left: -80px;
+            top: -100px;
+        }
+
+        .cta::after {
+            content: "";
+
+            position: absolute;
+
+            width: 250px;
+            height: 250px;
+
+            border-radius: 50%;
+
+            background: rgba(139,92,246,.10);
+
+            filter: blur(70px);
+
+            right: -80px;
+            bottom: -100px;
+        }
+
+        .cta > * {
+            position: relative;
+            z-index: 2;
+        }
+
+
+        /* =====================================================
+           MOBILE
+        ===================================================== */
+
+        @media(max-width: 900px) {
 
             .course-layout {
                 grid-template-columns: 1fr;
@@ -197,8 +704,40 @@
                 position: static;
             }
 
+        }
+
+        @media(max-width: 600px) {
+
+            .course-hero {
+                padding: 65px 6%;
+            }
+
             .course-hero h1 {
-                font-size: 34px;
+                font-size: 35px;
+            }
+
+            .course-hero p {
+                font-size: 15px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .hero-buttons .btn,
+            .outline-light {
+                width: 100%;
+                box-sizing: border-box;
+                text-align: center;
+            }
+
+            .module button {
+                padding: 17px;
+                font-size: 14px;
+            }
+
+            .course-sidebar {
+                padding: 22px;
             }
 
         }
@@ -207,20 +746,27 @@
 
 </head>
 
+
 <body>
 
 
-<!-- HEADER -->
+<!-- =====================================================
+     HEADER
+===================================================== -->
 
-<header>
+<header class="header">
 
-    <a class="logo" href="index.html">
-        CodeMaster <span>Academy</span>
+    <a href="index.html" class="logo">
+
+        <span class="webengine">Webengine</span><span class="creation">creation</span>
+
     </a>
 
-    <button id="menuBtn">
+
+    <button id="menuBtn" class="menu-btn">
         ☰
     </button>
+
 
     <nav id="nav">
 
@@ -240,12 +786,19 @@
             Contact
         </a>
 
+        <a href="courses.html" class="nav-btn">
+            Start Learning
+        </a>
+
     </nav>
 
 </header>
 
 
-<!-- COURSE HERO -->
+
+<!-- =====================================================
+     COURSE HERO
+===================================================== -->
 
 <section class="course-hero">
 
@@ -253,9 +806,11 @@
         PROFESSIONAL PROGRAM
     </small>
 
+
     <h1 id="title">
         Course
     </h1>
+
 
     <p id="intro">
         Loading course information...
@@ -264,19 +819,18 @@
 
     <div class="hero-buttons">
 
-        <a class="btn"
+        <a class="btn primary-btn"
            href="contact.html">
 
-            Enroll Now
+            Enroll Now →
 
         </a>
 
 
-        <a
-            id="brochure"
-            class="outline-light"
-            href="#"
-            download>
+        <a id="brochure"
+           class="outline-light"
+           href="#"
+           download>
 
             📥 Download Complete Brochure
 
@@ -287,7 +841,10 @@
 </section>
 
 
-<!-- COURSE CONTENT -->
+
+<!-- =====================================================
+     COURSE CONTENT
+===================================================== -->
 
 <section>
 
@@ -308,31 +865,34 @@
             </p>
 
 
-            <div id="modules">
+            <div id="modules"></div>
 
-                <!-- JS WILL LOAD MODULES -->
-
-            </div>
 
 
             <!-- PROJECTS -->
 
             <h2 style="margin-top:50px;">
+
                 Real-World Projects
+
             </h2>
 
-            <div
-                id="projects"
-                class="grid two">
+
+            <div id="projects"
+                 class="grid two">
 
             </div>
+
 
 
             <!-- AI -->
 
             <h2 style="margin-top:50px;">
+
                 AI & Generative AI
+
             </h2>
+
 
             <article class="ai">
 
@@ -376,10 +936,13 @@
             </article>
 
 
+
             <!-- FAQ -->
 
             <h2 style="margin-top:50px;">
+
                 Frequently Asked Questions
+
             </h2>
 
 
@@ -403,6 +966,7 @@
                 </div>
 
 
+
                 <div class="faq-item">
 
                     <button class="faq-question">
@@ -418,6 +982,7 @@
                     </div>
 
                 </div>
+
 
 
                 <div class="faq-item">
@@ -437,6 +1002,7 @@
                 </div>
 
 
+
                 <div class="faq-item">
 
                     <button class="faq-question">
@@ -452,6 +1018,7 @@
                     </div>
 
                 </div>
+
 
 
                 <div class="faq-item">
@@ -476,13 +1043,17 @@
         </main>
 
 
-        <!-- SIDEBAR -->
+
+        <!-- =================================================
+             SIDEBAR
+        ================================================= -->
 
         <aside class="course-sidebar">
 
             <small>
                 COURSE INVESTMENT
             </small>
+
 
             <div class="price"
                  id="price">
@@ -491,12 +1062,14 @@
 
             </div>
 
+
             <span class="old-price"
                   id="oldPrice">
 
                 ₹XX,XXX
 
             </span>
+
 
 
             <div class="sidebar-list">
@@ -532,12 +1105,14 @@
             </div>
 
 
-            <a class="btn full"
+
+            <a class="btn primary-btn full"
                href="contact.html">
 
-                Enroll Now
+                Enroll Now →
 
             </a>
+
 
 
             <div class="download-box">
@@ -569,7 +1144,10 @@
 </section>
 
 
-<!-- CTA -->
+
+<!-- =====================================================
+     CTA
+===================================================== -->
 
 <section class="cta">
 
@@ -579,34 +1157,47 @@
 
     <p>
         Build real projects and learn modern
-        technologies with CodeMaster Academy.
+        technologies with Webenginecreation.
     </p>
 
-    <a class="btn"
+    <a class="btn primary-btn"
        href="contact.html">
 
-        Enroll Now
+        Enroll Now →
 
     </a>
 
 </section>
 
 
-<!-- FOOTER -->
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
 
 <footer>
 
-    <div>
+    <div class="footer-brand">
 
-        <a class="logo"
-           href="index.html">
+        <a href="index.html" class="logo">
 
-            CodeMaster <span>Academy</span>
+            <span class="webengine">
+                Webengine
+            </span>
+
+            <span class="creation">
+                creation
+            </span>
 
         </a>
 
         <p>
-            Learn. Build. Grow.
+            Learn. Build. Innovate.
+        </p>
+
+        <p>
+            Practical technology training for the
+            next generation of developers.
         </p>
 
     </div>
@@ -644,11 +1235,40 @@
         </h4>
 
         <a href="about.html">
-            About
+            About Us
         </a>
 
         <a href="contact.html">
             Contact
+        </a>
+
+        <a href="courses.html">
+            Courses
+        </a>
+
+    </div>
+
+
+    <div>
+
+        <h4>
+            Technologies
+        </h4>
+
+        <a href="#">
+            Java
+        </a>
+
+        <a href="#">
+            Python
+        </a>
+
+        <a href="#">
+            React
+        </a>
+
+        <a href="#">
+            AI & Gemini
         </a>
 
     </div>
@@ -656,13 +1276,18 @@
 </footer>
 
 
-<div class="copy">
+<div class="copyright">
 
-    © 2026 CodeMaster Academy.
+    © 2026 Webenginecreation.
     All Rights Reserved.
 
 </div>
 
+
+
+<!-- =====================================================
+     EXISTING SCRIPT
+===================================================== -->
 
 <script src="script.js"></script>
 
@@ -674,11 +1299,6 @@
 ================================================== */
 
 const courses = {
-
-
-/* ==================================================
-   JAVA
-================================================== */
 
 java: {
 
@@ -974,22 +1594,16 @@ java: {
     ],
 
     projects: [
-
         ["☕","E-Commerce Application"],
         ["⚙","Microservices Task Management"],
         ["◇","GraphQL Full Stack Application"],
         ["🔥","Firebase Authentication Application"],
         ["🤖","Java + Gemini AI Chatbot"],
         ["🎓","AI Course Assistant"]
-
     ]
 
 },
 
-
-/* ==================================================
-   PYTHON
-================================================== */
 
 python: {
 
@@ -1211,22 +1825,16 @@ python: {
     ],
 
     projects: [
-
         ["⚡","FastAPI Employee Management"],
         ["🌐","Django E-Commerce"],
         ["⚛","React + FastAPI Application"],
         ["◇","GraphQL Application"],
         ["🔥","Firebase Authentication App"],
         ["🤖","Python AI Chatbot"]
-
     ]
 
 },
 
-
-/* ==================================================
-   AUTOMATION
-================================================== */
 
 automation: {
 
@@ -1395,22 +2003,16 @@ automation: {
     ],
 
     projects: [
-
         ["🧪","Selenium Automation Framework"],
         ["🎭","Playwright Testing Framework"],
         ["🔌","API Automation Framework"],
         ["🌐","Cross Browser Testing"],
         ["🤖","AI Test Case Generator"],
         ["🔍","AI Bug Analyzer"]
-
     ]
 
 },
 
-
-/* ==================================================
-   AI
-================================================== */
 
 ai: {
 
@@ -1519,14 +2121,12 @@ ai: {
     ],
 
     projects: [
-
         ["🤖","Java AI Chatbot"],
         ["🐍","Python AI Assistant"],
         ["📄","AI Document Chatbot"],
         ["📝","AI Resume Analyzer"],
         ["🧪","AI Test Case Generator"],
         ["🎓","AI Course Assistant"]
-
     ]
 
 }
@@ -1616,6 +2216,7 @@ course.modules.forEach(
 
         let html = "<ul>";
 
+
         module.topics.forEach(
             function(topic) {
 
@@ -1624,6 +2225,7 @@ course.modules.forEach(
 
             }
         );
+
 
         html += "</ul>";
 
@@ -1636,7 +2238,9 @@ course.modules.forEach(
             content.classList.toggle("active");
 
             const symbol =
-            button.querySelector("span:last-child");
+            button.querySelector(
+                "span:last-child"
+            );
 
             symbol.textContent =
             content.classList.contains("active")
@@ -1727,6 +2331,7 @@ document.querySelectorAll(
 );
 
 </script>
+
 
 </body>
 </html>
